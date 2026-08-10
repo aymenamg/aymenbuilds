@@ -1,33 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aymen Builds — AI-Powered Web Design for Growing Businesses</title>
-    <meta name="description" content="I build fast, professional websites for businesses in the USA, UK and Canada. Delivered in 48 hours. Starting at $149.">
+    <title id="page-title">مجوهرات كامل أمغشوش - أسعار الذهب اليومية باتنة</title>
+    <meta id="meta-description" name="description" content="اكتشف أسعار الذهب اليومية في باتنة عند مجوهرات كامل أمغشوش. بيع وشراء الذهب المحلي والمستورد 18 قيراط في الوقت الفعلي.">
     
+    <!-- Google Fonts: Cormorant Garamond (Serif), Amiri (Arabic Serif), Montserrat (Sans-serif) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <style>
+        /* Base Design Tokens */
         :root {
-            --bg-primary: #080810;
-            --bg-secondary: #0D0D1A;
-            --bg-footer: #05050A;
-            --accent-blue: #4361EE;
-            --accent-violet: #7209B7;
-            --text-main: #FFFFFF;
-            --text-muted: #A0A0B0;
-            --glass-bg: rgba(255, 255, 255, 0.04);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --glass-border-hover: rgba(255, 255, 255, 0.2);
-            --radius-card: 16px;
-            --radius-btn: 8px;
-            --font-heading: 'Syne', sans-serif;
-            --font-body: 'Plus Jakarta Sans', sans-serif;
+            --bg-dark: #0a0a0a;
+            --bg-card: #121212;
+            --gold-light: #f5d576;
+            --gold-medium: #d4af37;
+            --gold-dark: #b8860b;
+            --text-light: #f9f9f9;
+            --text-muted: #a3a3a3;
+            --gold-glow: rgba(212, 175, 55, 0.12);
+            --gold-glow-strong: rgba(212, 175, 55, 0.25);
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+            --font-arabic: 'Amiri', serif;
+            --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
 
+        /* Reset & Global */
         * {
             margin: 0;
             padding: 0;
@@ -35,2603 +37,1600 @@
         }
 
         html {
-            scroll-behavior: smooth;
-            font-size: 16px;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: var(--font-sans);
         }
 
         body {
-            font-family: var(--font-body);
-            background-color: var(--bg-primary);
-            color: var(--text-main);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-
-        /* Page Loader */
-        .page-loader {
-            position: fixed;
-            inset: 0;
-            background-color: var(--bg-primary);
-            z-index: 10000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: opacity 0.5s ease, visibility 0.5s ease;
-        }
-        .page-loader.fade-out {
-            opacity: 0;
-            visibility: hidden;
-        }
-        .loader-text {
-            font-family: var(--font-heading);
-            font-size: 2.5rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, var(--accent-blue), var(--accent-violet));
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            animation: pulse-loader 1s infinite alternate;
-        }
-        @keyframes pulse-loader {
-            from { opacity: 0.6; transform: scale(0.95); }
-            to { opacity: 1; transform: scale(1.05); }
-        }
-
-        /* Cursor Follower */
-        .cursor-dot {
-            position: fixed;
-            width: 8px;
-            height: 8px;
-            background-color: var(--accent-blue);
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 9999;
-            transform: translate(-50%, -50%);
-            transition: left 0.1s ease-out, top 0.1s ease-out;
-            box-shadow: 0 0 10px var(--accent-blue);
-            display: none;
-        }
-        
-        @media (pointer: fine) {
-            .cursor-dot { display: block; }
-            body { cursor: none; }
-            a, button, input, select, textarea, .faq-question { cursor: none; }
-        }
-
-        /* Typography */
-        h1, h2, h3, h4, h5, h6, .nav-logo {
-            font-family: var(--font-heading);
-            letter-spacing: -0.02em;
-            line-height: 1.2;
-        }
-
-        h1 { font-size: clamp(36px, 5vw, 60px); }
-        h2 { font-size: clamp(32px, 4vw, 42px); margin-bottom: 1rem; }
-        h3 { font-size: 24px; margin-bottom: 0.75rem; }
-        p { color: var(--text-muted); }
-        
-        a { text-decoration: none; color: inherit; }
-        ul { list-style: none; }
-
-        .gradient-text {
-            background: linear-gradient(135deg, var(--accent-blue), var(--accent-violet));
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-            color: transparent;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 3.5rem;
-        }
-
-        .section-title h2 {
-            margin-bottom: 0.5rem;
-        }
-
-        /* Layout */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        section {
-            padding: 6rem 0;
-        }
-        
-        .bg-alt {
-            background-color: var(--bg-secondary);
-        }
-
-        /* Buttons */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0.875rem 1.5rem;
-            border-radius: var(--radius-btn);
-            font-weight: 600;
-            font-family: var(--font-body);
-            transition: all 0.3s ease;
-            border: none;
-            outline: none;
-            cursor: pointer;
-            gap: 0.5rem;
-        }
-
-        .btn-primary {
-            background-color: var(--accent-blue);
-            color: white;
-            box-shadow: 0 0 15px rgba(67, 97, 238, 0.4);
-            animation: pulse-glow 2s infinite;
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 0 25px rgba(67, 97, 238, 0.6);
-        }
-
-        .btn-outline {
-            background-color: transparent;
-            border: 1px solid var(--glass-border);
-            color: white;
-            backdrop-filter: blur(12px);
-        }
-
-        .btn-outline:hover {
-            background-color: rgba(255, 255, 255, 0.05);
-            border-color: var(--accent-blue);
-            transform: translateY(-2px);
-        }
-
-        @keyframes pulse-glow {
-            0% { box-shadow: 0 0 0 0 rgba(67, 97, 238, 0.4); }
-            70% { box-shadow: 0 0 0 10px rgba(67, 97, 238, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(67, 97, 238, 0); }
-        }
-
-        /* Navbar */
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            padding: 1.5rem 0;
-            z-index: 1000;
-            transition: transform 0.3s ease, background-color 0.3s ease, backdrop-filter 0.3s ease;
-        }
-
-        .navbar.scrolled {
-            background-color: rgba(8, 8, 16, 0.85);
-            backdrop-filter: blur(12px);
-            padding: 1rem 0;
-            border-bottom: 1px solid var(--glass-border);
-        }
-
-        .navbar.hidden {
-            transform: translateY(-100%);
-        }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 1.5rem;
-            font-weight: 800;
-        }
-
-        .logo-icon {
-            color: #FBBF24;
-            font-size: 1.25rem;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-        }
-
-        .nav-link {
-            font-weight: 500;
-            color: var(--text-muted);
-            position: relative;
-            transition: color 0.3s ease;
-        }
-
-        .nav-link:hover {
-            color: white;
-        }
-
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -4px;
-            left: 0;
-            background-color: var(--accent-blue);
-            transition: width 0.3s ease;
-        }
-
-        .nav-link:hover::after {
-            width: 100%;
-        }
-
-        .mobile-toggle {
-            display: none;
-            background: none;
-            border: none;
-            color: white;
-            font-size: 1.5rem;
-        }
-
-        /* Hero Section */
-        .hero {
+            background-color: var(--bg-dark);
+            height: 100vh;
             min-height: 100vh;
             display: flex;
-            align-items: center;
-            position: relative;
-            padding-top: 6rem;
-            padding-bottom: 4rem;
-        }
-
-        .hero-bg-glow {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 70vw;
-            height: 70vw;
-            max-width: 900px;
-            max-height: 900px;
-            background: radial-gradient(circle, rgba(67, 97, 238, 0.15) 0%, rgba(114, 9, 183, 0.1) 40%, rgba(8, 8, 16, 0) 70%);
-            z-index: -1;
-            pointer-events: none;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .hero-badge {
-            display: inline-block;
-            padding: 0.5rem 1rem;
-            border-radius: 50px;
-            border: 1px solid var(--accent-blue);
-            color: var(--accent-blue);
-            font-size: 0.875rem;
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-            background-color: rgba(67, 97, 238, 0.1);
-        }
-
-        .hero h1 {
-            margin-bottom: 1.5rem;
-            opacity: 0;
-            transform: translateY(30px);
-            animation: heroFadeUp 0.8s ease forwards 0.2s;
-        }
-
-        .hero p.subheadline {
-            font-size: 1.125rem;
-            margin-bottom: 2rem;
-            opacity: 0;
-            transform: translateY(30px);
-            animation: heroFadeUp 0.8s ease forwards 0.4s;
-            max-width: 600px;
-        }
-
-        .hero-stats {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-bottom: 2rem;
-            opacity: 0;
-            transform: translateY(30px);
-            animation: heroFadeUp 0.8s ease forwards 0.5s;
-        }
-
-        .stat-pill {
-            font-size: 0.875rem;
-            color: var(--text-muted);
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            padding: 0.5rem 1rem;
-            border-radius: 50px;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-        
-        .stat-pill::before {
-            content: '✓';
-            color: var(--accent-blue);
-        }
-
-        .hero-btns {
-            display: flex;
-            gap: 1rem;
-            opacity: 0;
-            transform: translateY(30px);
-            animation: heroFadeUp 0.8s ease forwards 0.6s;
-            margin-bottom: 2rem;
-        }
-
-        .social-proof {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            opacity: 0;
-            animation: heroFadeUp 0.8s ease forwards 0.8s;
-            font-size: 0.875rem;
-            color: var(--text-muted);
-        }
-
-        .avatar-group {
-            display: flex;
-        }
-
-        .avatar {
-            width: 36px;
-            height: 36px;
-            border-radius: 50%;
-            border: 2px solid var(--bg-primary);
-            background-color: #333;
-            margin-left: -12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 11px;
-            font-weight: bold;
-            color: white;
-        }
-        
-        .avatar:first-child { margin-left: 0; }
-        .avatar:nth-child(1) { background: linear-gradient(135deg, #FF6B6B, #FF8E53); }
-        .avatar:nth-child(2) { background: linear-gradient(135deg, #4FACFE, #00F2FE); }
-        .avatar:nth-child(3) { background: linear-gradient(135deg, #43E97B, #38F9D7); }
-        .avatar:nth-child(4) { background: linear-gradient(135deg, #FA709A, #FEE140); }
-        .avatar:nth-child(5) { background: linear-gradient(135deg, #A18CD1, #FBC2EB); }
-
-        /* Browser Mockup */
-        .browser-mockup {
-            width: 100%;
-            height: 450px;
-            background: rgba(13, 13, 26, 0.8);
-            border: 1px solid var(--glass-border);
-            border-radius: 12px;
+            flex-direction: column;
             overflow: hidden;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
-            backdrop-filter: blur(12px);
-            display: flex;
-            flex-direction: column;
-            opacity: 0;
-            animation: heroFadeUp 0.8s ease forwards 0.8s, floating 6s ease-in-out infinite alternate;
-        }
-
-        @keyframes floating {
-            0% { transform: translateY(0px); }
-            100% { transform: translateY(-15px); }
-        }
-
-        .browser-header {
-            height: 40px;
-            background: rgba(255, 255, 255, 0.05);
-            border-bottom: 1px solid var(--glass-border);
-            display: flex;
-            align-items: center;
-            padding: 0 1rem;
-            gap: 8px;
-        }
-
-        .browser-dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-        }
-        .dot-red { background: #FF5F56; }
-        .dot-yellow { background: #FFBD2E; }
-        .dot-green { background: #27C93F; }
-
-        .browser-body {
-            flex: 1;
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .mockup-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .mockup-logo { width: 40px; height: 12px; background: rgba(255,255,255,0.2); border-radius: 4px; }
-        .mockup-links { display: flex; gap: 8px; }
-        .mockup-link { width: 20px; height: 6px; background: rgba(255,255,255,0.1); border-radius: 4px; }
-        
-        .mockup-hero {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            margin-top: 1rem;
-        }
-        .mockup-h1 { width: 70%; height: 24px; background: linear-gradient(90deg, var(--accent-blue), var(--accent-violet)); border-radius: 6px; }
-        .mockup-p1 { width: 90%; height: 10px; background: rgba(255,255,255,0.1); border-radius: 4px; }
-        .mockup-p2 { width: 60%; height: 10px; background: rgba(255,255,255,0.1); border-radius: 4px; }
-        
-        .mockup-cards {
-            display: flex;
-            gap: 1rem;
-            margin-top: auto;
-        }
-        .mockup-card {
-            flex: 1;
-            height: 120px;
-            background: rgba(255,255,255,0.05);
-            border-radius: 8px;
-        }
-
-        @keyframes heroFadeUp {
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Cards Shared */
-        .glass-card {
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: var(--radius-card);
-            backdrop-filter: blur(12px);
-            padding: 2.5rem 2rem;
-            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .glass-card:hover {
-            transform: translateY(-6px);
-            border-color: var(--glass-border-hover);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-        }
-
-        /* Reveal Animation */
-        .reveal {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Services Section */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2rem;
-        }
-
-        .service-icon {
-            width: 56px;
-            height: 56px;
-            background: rgba(67, 97, 238, 0.1);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-            color: var(--accent-blue);
-        }
-        
-        .service-card h3 {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            flex-wrap: wrap;
-        }
-        
-        .badge-popular {
-            font-size: 0.7rem;
-            padding: 0.2rem 0.6rem;
-            background: linear-gradient(90deg, var(--accent-blue), var(--accent-violet));
-            border-radius: 4px;
-            font-family: var(--font-body);
-            letter-spacing: 0;
-            white-space: nowrap;
-        }
-
-        .service-footer {
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid var(--glass-border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .service-price {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: white;
-            font-family: var(--font-heading);
-        }
-        
-        .service-delivery {
-            font-size: 0.875rem;
-            color: var(--text-muted);
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-        }
-
-        /* How It Works Section */
-        .timeline {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 2rem;
             position: relative;
-            margin-top: 2rem;
+            line-height: 1.4;
+            -webkit-font-smoothing: antialiased;
         }
-        
-        @media (min-width: 992px) {
-            .timeline::before {
-                content: '';
-                position: absolute;
-                top: 28px;
-                left: 12%;
-                right: 12%;
-                height: 2px;
-                background-image: linear-gradient(to right, var(--glass-border) 50%, transparent 50%);
-                background-size: 12px 2px;
-                background-repeat: repeat-x;
-                z-index: 0;
+
+        /* Scrollable fallback for small devices or landscape mode */
+        @media (max-height: 680px), (max-width: 768px) {
+            body {
+                overflow-y: auto;
+                height: auto;
             }
         }
 
-        .timeline-step {
-            position: relative;
-            z-index: 1;
-            text-align: center;
+        /* RTL & LTR Fonts */
+        html[dir="rtl"] {
+            font-family: var(--font-sans);
+        }
+        html[dir="rtl"] h1, 
+        html[dir="rtl"] h2, 
+        html[dir="rtl"] h3,
+        html[dir="rtl"] h4,
+        html[dir="rtl"] .store-name,
+        html[dir="rtl"] .hero-tagline,
+        html[dir="rtl"] .card-category {
+            font-family: var(--font-arabic);
         }
 
-        .step-number {
-            width: 56px;
-            height: 56px;
-            background: var(--bg-primary);
-            border: 2px solid var(--accent-blue);
-            color: var(--accent-blue);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin: 0 auto 1.5rem auto;
-            box-shadow: 0 0 15px rgba(67, 97, 238, 0.2);
-            font-family: var(--font-heading);
+        html[dir="ltr"] h1, 
+        html[dir="ltr"] h2, 
+        html[dir="ltr"] h3,
+        html[dir="ltr"] h4,
+        html[dir="ltr"] .store-name,
+        html[dir="ltr"] .hero-tagline,
+        html[dir="ltr"] .card-category {
+            font-family: var(--font-serif);
         }
 
-        .step-title {
-            font-size: 1.25rem;
-            color: white;
-            margin-bottom: 0.5rem;
-        }
-
-        /* Portfolio */
-        .portfolio-filters {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            margin-bottom: 3rem;
-            flex-wrap: wrap;
-        }
-        
-        .filter-btn {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid var(--glass-border);
-            padding: 0.5rem 1.25rem;
-            border-radius: 50px;
-            color: var(--text-muted);
-            cursor: pointer;
-            transition: all 0.3s ease;
-            font-family: var(--font-body);
-            font-weight: 500;
-        }
-        
-        .filter-btn:hover, .filter-btn.active {
-            background: var(--accent-blue);
-            color: white;
-            border-color: var(--accent-blue);
-        }
-
-        .portfolio-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-            gap: 2rem;
-        }
-
-        .project-card {
-            height: 320px;
-            border-radius: var(--radius-card);
-            overflow: hidden;
-            position: relative;
-            background-color: #1A1A24;
-            background-image: linear-gradient(135deg, #1A1A24, #12121A);
-            border: 1px solid var(--glass-border);
-            transition: opacity 0.4s ease, transform 0.4s ease;
-        }
-        
-        .project-card.hidden {
-            display: none;
-        }
-
-        .project-overlay {
+        /* Ambient Glow Effects */
+        .ambient-glow-1 {
             position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(8,8,16,0.9), rgba(67,97,238,0.2));
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            padding: 2.5rem 2rem;
-            opacity: 0.8;
-            transition: all 0.3s ease;
-        }
-        
-        .project-card:hover .project-overlay {
-            opacity: 1;
-            background: linear-gradient(to top, rgba(8,8,16,0.95), rgba(67,97,238,0.5));
-        }
-
-        .project-category {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #A0A0B0;
-            margin-bottom: 0.5rem;
-            font-weight: 600;
-            background: rgba(0,0,0,0.5);
-            padding: 0.2rem 0.6rem;
-            border-radius: 4px;
-            display: inline-block;
-            align-self: flex-start;
-        }
-
-        .project-title {
-            color: white;
-            margin-bottom: 0;
-            transform: translateY(15px);
-            transition: transform 0.3s ease;
-            font-size: 1.5rem;
-        }
-        
-        .project-view {
-            color: white;
-            font-weight: 600;
-            font-size: 0.875rem;
-            opacity: 0;
-            transform: translateY(15px);
-            transition: all 0.3s ease;
-            margin-top: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-        
-        .project-card:hover .project-title { transform: translateY(0); }
-        .project-card:hover .project-view { opacity: 1; transform: translateY(0); }
-
-        /* Comparison Section */
-        .difference {
-            padding: 100px 0;
-            background-color: var(--bg-secondary);
-        }
-        .diff-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            margin-top: 3rem;
-            margin-bottom: 4rem;
-        }
-        .diff-col {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-        .diff-meta {
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-        }
-        .diff-title-row {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-        .diff-meta h3 {
-            margin: 0;
-            font-size: 1.25rem;
-            color: white;
-            font-family: var(--font-heading);
-        }
-        .diff-meta span.project-category {
-            margin-bottom: 0;
-            font-size: 0.7rem;
-        }
-        .diff-meta p {
-            font-size: 0.875rem;
-            margin: 0;
-            color: var(--text-muted);
-        }
-        .comparison-slider {
-            width: 100%;
-            height: 380px;
-            border-radius: 16px;
-            overflow: hidden;
-            position: relative;
-            user-select: none;
-            -webkit-user-select: none;
-        }
-        .slider-pane {
-            position: absolute;
-            inset: 0;
-            overflow: hidden;
-        }
-        .before-pane {
-            width: 50%;
-            background: #1A1A2E;
-            z-index: 2;
-            border-right: 2px solid white;
-        }
-        .after-pane {
-            width: 100%;
-            background: #080810;
-            z-index: 1;
-        }
-        .slider-handle {
-            position: absolute;
-            top: 0;
-            bottom: 0;
+            top: -200px;
             left: 50%;
-            width: 0;
-            z-index: 3;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: ew-resize;
-        }
-        .handle-circle {
-            width: 40px;
-            height: 40px;
-            background: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #080810;
-            font-size: 12px;
-            font-weight: bold;
-            box-shadow: 0 0 10px rgba(0,0,0,0.5);
-            position: absolute;
             transform: translateX(-50%);
-        }
-        .slider-badge {
-            position: absolute;
-            top: 0;
-            left: 0;
-            color: white;
-            font-size: 11px;
-            font-weight: 600;
-            padding: 4px 10px;
-            border-radius: 0 0 8px 0;
-            z-index: 4;
-        }
-        .badge-before { background: #EF4444; }
-        .badge-after { background: #22C55E; }
-
-        /* Fake CSS UI Blocks */
-        .fake-bad-nav { height: 50px; background: #2A2A3E; display: flex; align-items: center; padding: 0 1rem; gap: 0.5rem; }
-        .fake-bad-nav-item { width: 30px; height: 10px; background: #666; }
-        .fake-bad-hero { height: 120px; background: #222236; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; }
-        .fake-bad-h1 { width: 120px; height: 16px; background: #666; }
-        .fake-bad-btn { width: 60px; height: 24px; background: #666; }
-        .fake-bad-content { display: flex; padding: 1.5rem; gap: 1rem; }
-        .fake-bad-card { flex: 1; height: 80px; background: #2A2A3E; }
-        .fake-bad-footer { position: absolute; bottom: 0; width: 100%; height: 40px; background: #111120; display: flex; align-items: center; justify-content: center; }
-        .fake-bad-footer-line { width: 100px; height: 6px; background: #666; }
-
-        .fake-good-nav { height: 50px; background: linear-gradient(to right, #0D0D1A, #141428); display: flex; align-items: center; justify-content: space-between; padding: 0 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .fake-good-logo { width: 80px; height: 16px; background: #4361EE; border-radius: 4px; }
-        .fake-good-cta { width: 60px; height: 24px; background: #4361EE; border-radius: 6px; }
-        .fake-good-hero { height: 120px; background: #0D0D1A; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; }
-        .fake-good-h1 { width: 60%; height: 18px; background: linear-gradient(90deg, #4361EE, #7209B7); border-radius: 4px; }
-        .fake-good-p1 { width: 40%; height: 8px; background: #555; border-radius: 4px; margin-top: 4px; }
-        .fake-good-p2 { width: 30%; height: 8px; background: #555; border-radius: 4px; }
-        .fake-good-btns { display: flex; gap: 0.5rem; margin-top: 0.5rem; }
-        .fake-good-btn-1 { width: 50px; height: 20px; background: #4361EE; border-radius: 4px; }
-        .fake-good-btn-2 { width: 50px; height: 20px; background: transparent; border: 1px solid #4361EE; border-radius: 4px; }
-        .fake-good-content { display: flex; padding: 1.5rem; gap: 1rem; align-items: flex-end; }
-        .fake-good-card { flex: 1; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 0.75rem; display: flex; flex-direction: column; gap: 0.5rem; }
-        .fake-good-icon { width: 24px; height: 24px; background: #4361EE; border-radius: 6px; }
-        .fake-good-line-1 { width: 100%; height: 6px; background: #666; border-radius: 3px; }
-        .fake-good-line-2 { width: 60%; height: 6px; background: #666; border-radius: 3px; }
-        .fake-good-footer { position: absolute; bottom: 0; width: 100%; height: 50px; background: #07070D; display: flex; align-items: center; justify-content: space-between; padding: 0 1.5rem; border-top: 1px solid rgba(255,255,255,0.05); }
-
-        /* Why Choose Me */
-        .why-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-        
-        .why-card {
-            text-align: center;
-            padding: 2.5rem;
-        }
-        
-        .why-icon {
-            width: 64px;
-            height: 64px;
-            background: linear-gradient(135deg, rgba(67,97,238,0.2), rgba(114,9,183,0.2));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1.5rem auto;
-            color: white;
-            border: 1px solid rgba(255,255,255,0.1);
-        }
-
-        /* Pricing */
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2rem;
-            align-items: stretch;
-            margin-bottom: 3rem;
-        }
-
-        .pricing-card {
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
-        
-        .pricing-card.featured {
-            border-color: var(--accent-blue);
-            box-shadow: 0 0 30px rgba(67, 97, 238, 0.15);
-            transform: scale(1.05);
-            background: linear-gradient(to bottom, rgba(67,97,238,0.08), var(--glass-bg));
-            z-index: 10;
-        }
-        
-        .pricing-card.featured:hover {
-            transform: scale(1.05) translateY(-6px);
-            box-shadow: 0 10px 40px rgba(67, 97, 238, 0.25);
-        }
-
-        .pricing-header {
-            margin-bottom: 2rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--glass-border);
-        }
-
-        .pricing-label {
-            font-size: 0.875rem;
-            color: var(--accent-blue);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 0.5rem;
-        }
-
-        .price-amount {
-            font-size: 3.5rem;
-            font-family: var(--font-heading);
-            color: white;
-            font-weight: 700;
-            line-height: 1;
-        }
-        
-        .price-amount span {
-            font-size: 1.5rem;
-            color: var(--text-muted);
-            font-family: var(--font-body);
-            font-weight: 400;
-        }
-
-        .pricing-features {
-            flex-grow: 1;
-            margin-bottom: 2rem;
-        }
-
-        .pricing-features li {
-            display: flex;
-            align-items: flex-start;
-            gap: 0.75rem;
-            margin-bottom: 1rem;
-            color: #E2E8F0;
-        }
-        
-        .pricing-features li::before {
-            content: '✓';
-            color: var(--accent-blue);
-            font-weight: bold;
-            font-size: 1.1rem;
-        }
-
-        .pricing-card .btn { width: 100%; }
-
-        /* Add-ons row */
-        .addons-row {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-        
-        .addon-card {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.5rem;
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 12px;
-        }
-        
-        .addon-info h4 { font-size: 1.1rem; margin-bottom: 0.25rem; }
-        .addon-price { font-weight: 700; color: var(--accent-blue); }
-
-        /* Testimonials */
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2rem;
-        }
-
-        .testimonial-stars {
-            color: #FBBF24;
-            margin-bottom: 1.5rem;
-            letter-spacing: 2px;
-        }
-
-        .testimonial-quote {
-            font-size: 1.125rem;
-            color: white;
-            font-style: italic;
-            margin-bottom: 2rem;
-            line-height: 1.7;
-        }
-
-        .testimonial-author {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .author-avatar {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--accent-blue), var(--accent-violet));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 700;
-            font-size: 1.25rem;
-        }
-
-        .author-info h4 {
-            color: white;
-            font-size: 1rem;
-            margin-bottom: 0.25rem;
-        }
-
-        .author-info p {
-            font-size: 0.875rem;
-            margin-bottom: 0;
-            color: var(--accent-blue);
-        }
-
-        /* FAQ */
-        .faq-list {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .faq-item {
-            border-bottom: 1px solid var(--glass-border);
-        }
-
-        .faq-question {
-            width: 100%;
-            text-align: left;
-            background: none;
-            border: none;
-            padding: 1.5rem 0;
-            font-size: 1.125rem;
-            font-weight: 600;
-            color: white;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-family: var(--font-body);
-        }
-
-        .faq-icon {
-            width: 24px;
-            height: 24px;
-            position: relative;
-            transition: transform 0.3s ease;
-        }
-        
-        .faq-icon::before, .faq-icon::after {
-            content: '';
-            position: absolute;
-            background-color: var(--accent-blue);
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-        }
-        
-        .faq-icon::before { width: 16px; height: 2px; }
-        .faq-icon::after { width: 2px; height: 16px; transition: transform 0.3s ease; }
-
-        .faq-item.active .faq-icon::after {
-            transform: translate(-50%, -50%) rotate(90deg);
-            opacity: 0;
-        }
-
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease, padding 0.3s ease;
-        }
-
-        .faq-answer-inner {
-            padding-bottom: 1.5rem;
-            color: var(--text-muted);
-            line-height: 1.7;
-        }
-
-        /* Contact Section */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 3fr 2fr;
-            gap: 3rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .contact-form {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-        }
-        
-        .form-group.full { grid-column: 1 / -1; }
-
-        .form-control {
-            width: 100%;
-            padding: 1rem 1.25rem;
-            background: rgba(0, 0, 0, 0.2);
-            border: 1px solid var(--glass-border);
-            border-radius: var(--radius-btn);
-            color: white;
-            font-family: var(--font-body);
-            font-size: 1rem;
-            transition: border-color 0.3s ease, box-shadow 0.3s ease;
-            outline: none;
-        }
-
-        .form-control:focus {
-            border-color: var(--accent-blue);
-            box-shadow: 0 0 0 2px rgba(67, 97, 238, 0.2);
-        }
-        
-        select.form-control {
-            appearance: none;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23A0A0B0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-            background-repeat: no-repeat;
-            background-position: right 1rem center;
-            background-size: 1em;
-        }
-
-        select.form-control option { background-color: var(--bg-secondary); color: white; }
-        textarea.form-control { resize: vertical; min-height: 150px; }
-
-        .contact-info-cards {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-        
-        .info-card {
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            padding: 1.5rem;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-        
-        .info-card-icon {
-            font-size: 1.5rem;
-            width: 48px;
-            height: 48px;
-            background: rgba(255,255,255,0.05);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .form-message {
-            display: none;
-            padding: 1rem;
-            background: rgba(39, 201, 63, 0.1);
-            border: 1px solid #27C93F;
-            color: #27C93F;
-            border-radius: var(--radius-btn);
-            margin-top: 1rem;
-            text-align: center;
-        }
-
-        /* Floating Buttons */
-        .floating-buttons {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            z-index: 9999;
-        }
-        
-        .float-btn {
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            transition: transform 0.3s ease;
-            position: relative;
-        }
-        
-        .float-btn:hover {
-            transform: scale(1.1);
-        }
-        
-        .float-btn::before {
-            content: attr(title);
-            position: absolute;
-            right: 75px;
-            background: rgba(0,0,0,0.8);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 6px;
-            font-size: 0.875rem;
-            white-space: nowrap;
-            opacity: 0;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.06) 0%, rgba(10, 10, 10, 0) 70%);
+            z-index: 0;
             pointer-events: none;
-            transition: opacity 0.3s ease;
-            font-family: var(--font-body);
-        }
-        
-        .float-btn:hover::before {
-            opacity: 1;
-        }
-        
-        .wa-btn { background-color: #25D366; }
-        .ai-btn { background-color: var(--accent-blue); }
-
-        /* Footer */
-        .footer {
-            background-color: var(--bg-footer);
-            padding: 5rem 0 2rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
         }
 
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-
-        .footer-brand {
-            max-width: 350px;
-        }
-
-        .footer-tagline {
-            margin-top: 1.5rem;
-            font-size: 1.1rem;
-        }
-
-        .footer h4 {
-            color: white;
-            margin-bottom: 1.5rem;
-            font-size: 1.125rem;
-        }
-
-        .footer-links {
+        /* Main Container: 100vh Single Screen Layout */
+        .main-container {
+            flex: 1;
             display: flex;
             flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .footer-links a {
-            color: var(--text-muted);
-            transition: color 0.3s ease;
-        }
-
-        .footer-links a:hover { color: var(--accent-blue); }
-
-        .footer-bottom {
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.875rem;
-        }
-
-        .nav-calendly {
-            text-decoration: none;
-            transition: all 0.3s ease;
-        }
-        .nav-calendly:hover {
-            text-decoration: underline;
-        }
-
-        .btn-calendly {
-            background: transparent;
-            border: 1px solid #22C55E;
-            color: #22C55E;
-            border-radius: 8px;
-            padding: 12px 24px;
-            font-size: 15px;
-            font-weight: 500;
-            transition: background-color 0.2s ease, transform 0.3s ease;
-        }
-
-        .btn-calendly:hover {
-            background-color: rgba(34, 197, 94, 0.08);
-            transform: translateY(-2px);
-        }
-
-        @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5); }
-            70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
-        }
-
-        /* Trust Bar */
-        .trust-bar {
-            background: rgba(67, 97, 238, 0.08);
-            border-bottom: 1px solid rgba(67, 97, 238, 0.2);
-            height: 40px;
-            overflow: hidden;
-            position: relative;
             width: 100%;
-        }
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-        .trust-track {
-            display: flex;
-            width: max-content;
-            animation: marquee 30s linear infinite;
-            align-items: center;
-            height: 40px;
-        }
-        .trust-bar:hover .trust-track {
-            animation-play-state: paused;
-        }
-        .trust-item {
-            font-size: 12px;
-            font-weight: 500;
-            color: #A0A0B8;
-            margin-right: 48px;
-            white-space: nowrap;
-        }
-        .trust-item span {
-            color: #4361EE;
-        }
-
-        /* Results Section */
-        .results-section {
-            background-color: #080810;
-            padding: 100px 0;
-        }
-        .results-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 2rem;
-        }
-        .result-card {
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.08);
-            border-radius: 16px;
-            padding: 32px 24px;
-            text-align: center;
-            transition: all 0.3s ease;
-        }
-        .result-card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(67, 97, 238, 0.4);
-        }
-        .result-icon {
-            width: 32px;
-            height: 32px;
-            color: #4361EE;
-            margin: 0 auto 16px auto;
-        }
-        .result-number {
-            font-size: 52px;
-            font-weight: 500;
-            background: linear-gradient(135deg, #4361EE, #7209B7);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            line-height: 1.1;
-        }
-        .result-label {
-            font-size: 16px;
-            color: white;
-            font-weight: 500;
-            margin-top: 8px;
-        }
-        .result-subtext {
-            font-size: 13px;
-            color: #A0A0B8;
-            margin-top: 8px;
-            line-height: 1.6;
-        }
-
-        @media (max-width: 600px) {
-            .trust-bar { display: none; }
-            .results-grid { grid-template-columns: 1fr 1fr; }
-            .result-number { font-size: 40px; }
-            .results-section { padding: 60px 20px; }
-            
-            .hero-btns {
-                flex-direction: column;
-                width: 100%;
-            }
-            .hero-btns .btn {
-                width: 100%;
-            }
-        }
-
-        /* Responsive */
-        @media (max-width: 992px) {
-            .hero-grid { grid-template-columns: 1fr; text-align: center; }
-            .hero p.subheadline { margin-left: auto; margin-right: auto; }
-            .hero-stats { justify-content: center; }
-            .hero-btns { justify-content: center; }
-            .social-proof { justify-content: center; }
-            .browser-mockup { max-width: 600px; margin: 0 auto; height: 350px; }
-            .pricing-card.featured { transform: none; }
-            .pricing-card.featured:hover { transform: translateY(-6px); }
-            .contact-grid { grid-template-columns: 1fr; }
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.5rem 1.5rem 1.5rem 1.5rem;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            justify-content: center;
         }
 
         @media (max-width: 768px) {
-            .nav-links, .nav-cta { display: none; }
-            .mobile-toggle { display: block; }
-            .navbar.mobile-open {
-                background-color: var(--bg-primary);
-                height: 100vh;
-                align-items: flex-start;
+            .main-container {
+                height: auto;
+                overflow: visible;
+                padding: 1rem 1rem 2rem 1rem;
             }
-            .navbar.mobile-open .nav-links {
-                display: flex;
-                flex-direction: column;
-                position: absolute;
-                top: 80px;
-                left: 0;
-                width: 100%;
-                padding: 2rem;
-                font-size: 1.5rem;
-                align-items: center;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+            z-index: 10;
+        }
+
+        .lang-toggle {
+            display: flex;
+            align-items: center;
+            background: rgba(18, 18, 18, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 30px;
+            padding: 3px;
+            backdrop-filter: blur(8px);
+            transition: var(--transition-smooth);
+        }
+
+        .lang-toggle:hover {
+            border-color: var(--gold-medium);
+        }
+
+        .lang-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            cursor: pointer;
+            border-radius: 20px;
+            transition: var(--transition-smooth);
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--gold-medium), var(--gold-light));
+            color: var(--bg-dark);
+            box-shadow: 0 2px 6px rgba(212, 175, 55, 0.2);
+        }
+
+        .admin-trigger-btn {
+            background: transparent;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            color: var(--gold-light);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: var(--font-sans);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .admin-trigger-btn:hover {
+            background: rgba(212, 175, 55, 0.05);
+            border-color: var(--gold-light);
+            box-shadow: 0 0 8px var(--gold-glow);
+        }
+
+        /* Split Layout Grid */
+        .split-layout {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 1.75rem;
+            align-items: center;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        @media (max-width: 768px) {
+            .split-layout {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                overflow: visible;
             }
-            .navbar.mobile-open .nav-cta {
-                display: block;
-                position: absolute;
-                top: 350px;
-                left: 50%;
-                transform: translateX(-50%);
+        }
+
+        /* COLUMN A: Branding & Prices */
+        .col-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        @media (max-width: 768px) {
+            .col-left {
+                height: auto;
+                overflow: visible;
             }
-            .timeline { grid-template-columns: 1fr; gap: 2rem; }
-            .timeline-step { display: flex; flex-direction: column; align-items: center; }
-            .contact-form { grid-template-columns: 1fr; }
-            .footer-grid { grid-template-columns: 1fr; text-align: center; }
-            .footer-brand { margin: 0 auto; }
-            section { padding: 4rem 0; }
-            
-            .diff-grid { grid-template-columns: 1fr; }
-            .comparison-slider { height: 280px; }
-            .difference { padding: 60px 0; }
+        }
+
+        /* Branding Panel */
+        .branding-panel {
+            text-align: center;
+            margin-bottom: 0.75rem;
+        }
+
+        .logo-container {
+            margin-bottom: 0.25rem;
+            display: inline-block;
+            transition: var(--transition-smooth);
+        }
+
+        .gold-logo {
+            width: 70px;
+            height: 70px;
+            filter: drop-shadow(0 0 4px var(--gold-glow));
+        }
+
+        .store-name {
+            font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+            font-weight: 300;
+            letter-spacing: 0.03em;
+            color: var(--text-light);
+            line-height: 1.2;
+            margin-bottom: 0.15rem;
+        }
+
+        .hero-tagline {
+            font-size: clamp(0.85rem, 1.5vw, 1rem);
+            color: var(--text-light);
+            font-weight: 300;
+            letter-spacing: 0.03em;
+            opacity: 0.9;
+        }
+
+        .hero-location {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 0.15rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+
+        .location-icon {
+            width: 11px;
+            height: 11px;
+            fill: var(--gold-medium);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold-light) 50%, var(--gold-dark) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gold-divider {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold-medium), transparent);
+            margin: 0.5rem auto;
+            position: relative;
+        }
+
+        /* Prices Dashboard Box */
+        .pricing-dashboard {
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Update Pill */
+        .update-status-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 0.75rem;
+        }
+
+        .update-pill {
+            background: rgba(212, 175, 55, 0.04);
+            border: 1px solid rgba(212, 175, 55, 0.18);
+            border-radius: 30px;
+            padding: 4px 12px;
+            font-size: 0.72rem;
+            color: var(--text-light);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .status-dot {
+            width: 6px;
+            height: 6px;
+            background-color: #2ec4b6;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 6px #2ec4b6;
+        }
+
+        .status-dot.loading {
+            background-color: var(--gold-medium);
+            box-shadow: 0 0 6px var(--gold-medium);
+            animation: pulse-dot 1.5s infinite ease-in-out;
+        }
+
+        .status-dot.error {
+            background-color: #e63946;
+            box-shadow: 0 0 6px #e63946;
+        }
+
+        @keyframes pulse-dot {
+            0% { opacity: 0.3; transform: scale(0.8); }
+            50% { opacity: 1; transform: scale(1.1); }
+            100% { opacity: 0.3; transform: scale(0.8); }
+        }
+
+        /* Pricing Card Grid */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+        }
+
+        .price-card {
+            background-color: var(--bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 8px;
+            padding: 0.85rem 1rem;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition-smooth);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .price-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold-dark), var(--gold-light), var(--gold-dark));
+            opacity: 0.7;
+        }
+
+        .price-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.6), 0 0 10px var(--gold-glow);
+        }
+
+        .card-header-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-category {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-light);
+        }
+
+        .card-karat {
+            font-size: 0.65rem;
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            color: var(--gold-light);
+            padding: 1px 5px;
+            border-radius: 3px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .card-price-range {
+            font-size: clamp(1.05rem, 2vw, 1.35rem);
+            color: var(--gold-light);
+            font-weight: 500;
+            margin-top: auto;
+            letter-spacing: 0.01em;
+            direction: ltr;
+        }
+
+        html[dir="rtl"] .card-price-range {
+            font-family: var(--font-sans);
+            text-align: right;
+        }
+        html[dir="ltr"] .card-price-range {
+            font-family: var(--font-serif);
+            text-align: left;
+        }
+
+        .price-card-full {
+            grid-column: 1 / -1;
+            background-color: var(--bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 8px;
+            padding: 0.75rem 1.25rem;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition-smooth);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .price-card-full::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--gold-dark), var(--gold-light), var(--gold-dark));
+            opacity: 0.7;
+        }
+        html[dir="rtl"] .price-card-full::before {
+            left: auto;
+            right: 0;
+        }
+
+        .price-card-full:hover {
+            transform: translateY(-2px);
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.6), 0 0 10px var(--gold-glow);
+        }
+
+        .placeholder-shimmer {
+            color: var(--text-muted);
+            animation: pulse-shimmer 1.5s infinite;
+        }
+
+        @keyframes pulse-shimmer {
+            0% { opacity: 0.4; }
+            50% { opacity: 0.7; }
+            100% { opacity: 0.4; }
+        }
+
+        /* COLUMN B: Instagram & Contact */
+        .col-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .col-right {
+                height: auto;
+            }
+        }
+
+        /* Combined Instagram & Contact Card */
+        .promo-card {
+            background-color: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 1.25rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .promo-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--gold-light);
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* Instagram QR code wrapper */
+        .qr-wrapper {
+            background: #121212;
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            border-radius: 8px;
+            padding: 8px;
+            margin-bottom: 0.75rem;
+            box-shadow: 0 0 15px var(--gold-glow);
+            transition: var(--transition-smooth);
+            display: inline-block;
+        }
+
+        .qr-wrapper:hover {
+            transform: scale(1.02);
+            border-color: var(--gold-light);
+            box-shadow: 0 0 20px var(--gold-glow-strong);
+        }
+
+        .qr-code-img {
+            width: 120px;
+            height: 120px;
+            display: block;
+        }
+
+        .instagram-handle {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            font-weight: 500;
+            margin-bottom: 0.85rem;
+            display: block;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+        .instagram-handle:hover {
+            color: var(--gold-light);
+            text-shadow: 0 0 5px var(--gold-glow);
+        }
+
+        /* Small Contact Info block */
+        .contact-mini-info {
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 0.75rem;
+            margin-bottom: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            text-align: right; /* RTL default */
+        }
+        
+        html[dir="ltr"] .contact-mini-info {
+            text-align: left;
+        }
+
+        .mini-info-item {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .mini-info-label {
+            color: var(--gold-medium);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .mini-info-value {
+            color: var(--text-light);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .mini-info-value a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+        .mini-info-value a:hover {
+            color: var(--gold-light);
+        }
+
+        /* CTA Buttons Column */
+        .cta-btns {
+            width: 100%;
+            display: flex;
+            gap: 0.65rem;
+        }
+
+        .cta-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            font-family: var(--font-sans);
+            font-weight: 600;
+            font-size: 0.8rem;
+            padding: 0.75rem;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold-medium) 50%, var(--gold-light) 100%);
+            color: var(--bg-dark);
+            border: none;
+            box-shadow: 0 2px 10px rgba(184, 134, 11, 0.2);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+            filter: brightness(1.03);
+        }
+
+        .btn-call {
+            background: transparent;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: var(--gold-light);
+        }
+
+        .btn-call:hover {
+            background: rgba(212, 175, 55, 0.05);
+            border-color: var(--gold-light);
+            transform: translateY(-1px);
+        }
+
+        /* ERROR BANNER */
+        .error-banner {
+            display: none;
+            background: rgba(230, 57, 70, 0.12);
+            border: 1px solid rgba(230, 57, 70, 0.25);
+            color: #ffb3b8;
+            border-radius: 6px;
+            padding: 6px 12px;
+            margin-bottom: 0.5rem;
+            font-size: 0.75rem;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-3px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            background-color: #050505;
+            padding: 0.5rem 0;
+            text-align: center;
+            z-index: 1;
+            margin-top: auto;
+        }
+
+        .footer-copyright {
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            letter-spacing: 0.03em;
+        }
+
+        /* =========================================================================
+        * MODALS & POPUPS STYLING (ADMIN PANEL)
+        * ========================================================================= */
+        
+        .admin-modal {
+            background-color: var(--bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 12px;
+            padding: 1.5rem;
+            color: var(--text-light);
+            max-width: 380px;
+            width: 90%;
+            margin: auto;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8), 0 0 20px var(--gold-glow);
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+        }
+
+        .admin-modal::backdrop {
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(5px);
+        }
+
+        .admin-large-modal {
+            max-width: 480px;
+        }
+
+        .admin-modal h3 {
+            font-size: 1.15rem;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .admin-modal h4 {
+            font-size: 0.85rem;
+            color: var(--gold-medium);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-section {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 0.75rem;
+        }
+
+        .form-section:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 0.75rem;
+        }
+
+        .form-group label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .form-group input[type="password"],
+        .form-group input[type="url"],
+        .form-group input[type="text"] {
+            background: #0a0a0a;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 6px;
+            padding: 8px 12px;
+            color: var(--text-light);
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            width: 100%;
+            transition: var(--transition-smooth);
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--gold-medium);
+            box-shadow: 0 0 6px var(--gold-glow);
+        }
+
+        .form-error {
+            color: #e63946;
+            font-size: 0.7rem;
+            margin-top: 2px;
+        }
+
+        /* Source Toggle Selector */
+        .source-toggle {
+            display: flex;
+            gap: 15px;
+            margin-top: 0.25rem;
+        }
+
+        .source-toggle label {
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+
+        .source-toggle input[type="radio"] {
+            accent-color: var(--gold-medium);
+        }
+
+        /* Price Inputs Grid */
+        .admin-price-inputs {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 0.5rem;
+        }
+
+        .price-input-row {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .price-row-title {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .price-input-row input {
+            background: #0a0a0a;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            padding: 6px;
+            color: var(--text-light);
+            font-size: 0.8rem;
+            text-align: center;
+            width: 100%;
+        }
+
+        .price-input-row input:focus {
+            outline: none;
+            border-color: var(--gold-medium);
+        }
+
+        /* Actions buttons inside form */
+        .form-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 1.25rem;
+        }
+
+        .form-btn {
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-close {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--text-muted);
+        }
+        .btn-close:hover {
+            border-color: rgba(255, 255, 255, 0.3);
+            color: var(--text-light);
+        }
+
+        .btn-save {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold-light));
+            border: none;
+            color: var(--bg-dark);
+            box-shadow: 0 2px 6px rgba(184, 134, 11, 0.2);
+        }
+        .btn-save:hover {
+            filter: brightness(1.05);
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.4);
         }
     </style>
 </head>
 <body>
 
-    <div class="page-loader" id="pageLoader">
-        <div class="loader-text">Aymen Builds</div>
-    </div>
+    <div class="ambient-glow-1"></div>
 
-    <div class="cursor-dot"></div>
+    <!-- Main Wrapper (Fixed single viewport container) -->
+    <div class="main-container">
+        
+        <!-- Top Navigation / Language & Admin -->
+        <header class="top-bar">
+            <!-- Left Side: Admin trigger button -->
+            <button id="admin-trigger-btn" class="admin-trigger-btn" onclick="openPasscodeModal()" aria-label="Admin Panel" data-key="adminBtn">🔑 الإدارة</button>
 
-    <div class="floating-buttons">
-        <!-- VOICEFLOW: paste your Voiceflow embed script here -->
-        <button class="float-btn ai-btn" title="Chat with AI Assistant" onclick="alert('Voiceflow widget opens here')">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-        </button>
-        <a href="https://wa.me/1234567890" class="float-btn wa-btn" target="_blank" title="Chat on WhatsApp">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-        </a>
-    </div>
-
-    <nav class="navbar" id="navbar">
-        <div class="container nav-container">
-            <a href="#" class="nav-logo">
-                <span class="logo-icon">⚡</span>
-                Aymen Builds
-            </a>
-            
-            <ul class="nav-links">
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#portfolio" class="nav-link">Work</a></li>
-                <li><a href="#pricing" class="nav-link">Pricing</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            
-            <div class="nav-cta" style="display: flex; align-items: center;">
-                <a href="https://calendly.com/aymenbuilds/free-call" target="_blank" rel="noopener noreferrer" class="nav-calendly" style="color: #22C55E; font-size: 14px; margin-right: 16px;">Book a Call</a>
-                <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+            <!-- Right Side: Language switches -->
+            <div class="lang-toggle">
+                <button id="lang-btn-fr" class="lang-btn" onclick="changeLanguage('fr')" aria-label="Langue Française">FR</button>
+                <button id="lang-btn-ar" class="lang-btn active" onclick="changeLanguage('ar')" aria-label="اللغة العربية">العربية</button>
             </div>
+        </header>
+
+        <!-- Dynamic Error Banner -->
+        <div id="error-banner" class="error-banner">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align: middle;">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <span data-key="errorMsg">الأسعار قيد التحديث، يرجى المحاولة لاحقاً</span>
+        </div>
+
+        <!-- Split Grid Content Area -->
+        <div class="split-layout">
             
-            <button class="mobile-toggle" id="mobileToggle">☰</button>
-        </div>
-    </nav>
-
-    <div class="trust-bar">
-        <div class="trust-track">
-            <div class="trust-item"><span>⚡</span> 48hr Delivery Guarantee</div>
-            <div class="trust-item"><span>✓</span> Stripe & PayPal Secured</div>
-            <div class="trust-item"><span>★</span> 100% Client Satisfaction</div>
-            <div class="trust-item"><span>⚡</span> 50+ Projects Delivered</div>
-            <div class="trust-item"><span>✓</span> Free Revision Included</div>
-            <div class="trust-item"><span>★</span> AI-Powered Development</div>
-            <div class="trust-item"><span>⚡</span> Mobile-First Every Time</div>
-            <div class="trust-item"><span>✓</span> No Hidden Fees Ever</div>
-            <div class="trust-item"><span>⚡</span> 48hr Delivery Guarantee</div>
-            <div class="trust-item"><span>✓</span> Stripe & PayPal Secured</div>
-            <div class="trust-item"><span>★</span> 100% Client Satisfaction</div>
-            <div class="trust-item"><span>⚡</span> 50+ Projects Delivered</div>
-            <div class="trust-item"><span>✓</span> Free Revision Included</div>
-            <div class="trust-item"><span>★</span> AI-Powered Development</div>
-            <div class="trust-item"><span>⚡</span> Mobile-First Every Time</div>
-            <div class="trust-item"><span>✓</span> No Hidden Fees Ever</div>
-        </div>
-    </div>
-
-    <header class="hero" id="hero">
-        <div class="hero-bg-glow"></div>
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <div style="font-size: 13px; color: #A0A0B8; margin-bottom: 16px;">
-                    <span style="width: 8px; height: 8px; border-radius: 50%; background: #22C55E; display: inline-block; margin-right: 8px; vertical-align: middle; animation: pulse 2s infinite;"></span>
-                    Available for new projects — <span style="color: white; font-weight: 600;">2 spots left this month</span>
-                </div>
-                <div class="hero-badge">AI-Powered Web Developer</div>
-                <h1 class="gradient-text">I Build Websites That Turn Visitors Into Paying Customers</h1>
-                <p class="subheadline">Hey, I'm Aymen — I design and build fast, professional websites for businesses in the USA, UK and Canada. Delivered in 48 hours. No agencies. No delays. Just results.</p>
-                
-                <div class="hero-stats">
-                    <div class="stat-pill">50+ Projects Delivered</div>
-                    <div class="stat-pill">48hr Average Delivery</div>
-                    <div class="stat-pill">100% Client Satisfaction</div>
-                </div>
-
-                <div class="hero-btns">
-                    <a href="#contact" class="btn btn-primary">Start Your Project →</a>
-                    <a href="#portfolio" class="btn btn-outline">See My Work</a>
-                    <a href="https://calendly.com/aymenbuilds/free-call" target="_blank" rel="noopener noreferrer" class="btn btn-calendly">Book a Free Call →</a>
-                </div>
-                
-                <div class="social-proof">
-                    <div class="avatar-group">
-                        <div class="avatar">JR</div>
-                        <div class="avatar">SM</div>
-                        <div class="avatar">DK</div>
-                        <div class="avatar">AL</div>
-                        <div class="avatar">EB</div>
+            <!-- COLUMN A: Branding & Prices -->
+            <section class="col-left">
+                <!-- Branding Panel -->
+                <div class="branding-panel">
+                    <div class="logo-container">
+                        <!-- User's actual logo image, fallback to elegant calligraphic K monogram if image fails -->
+                        <img id="logo-img" src="images/logo.jpg" alt="Logo" onerror="handleLogoError()" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto; filter: drop-shadow(0 0 4px var(--gold-glow)); border: 1.5px solid rgba(212, 175, 55, 0.4);">
+                        <svg id="logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="gold-logo" style="display: none; margin: 0 auto;" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#b8860b" />
+                                    <stop offset="30%" stop-color="#e6ca65" />
+                                    <stop offset="70%" stop-color="#f5d576" />
+                                    <stop offset="100%" stop-color="#b8860b" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="43" stroke="url(#gold-grad)" stroke-width="2" />
+                            <!-- Ribbon-like loop K -->
+                            <path d="M 46 24 C 41 24, 41 76, 46 76 C 51 76, 51 24, 46 24 Z M 53 45 C 55 42, 63 32, 61 26 C 59 20, 50 30, 52 48 C 53 58, 62 70, 62 75 M 36 60 C 42 60, 48 55, 52 48" stroke="url(#gold-grad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
                     </div>
-                    <span>Trusted by business owners worldwide</span>
+                    <h1 class="store-name serif-title gold-gradient-text" data-key="storeName">مجوهرات كامل أمغشوش</h1>
+                    <p class="hero-tagline" data-key="tagline">مجوهرات ذهبية — بيع، شراء، مستعمل</p>
+                    <div class="gold-divider"></div>
                 </div>
-            </div>
-            
-            <div class="browser-mockup">
-                <div class="browser-header">
-                    <div class="browser-dot dot-red"></div>
-                    <div class="browser-dot dot-yellow"></div>
-                    <div class="browser-dot dot-green"></div>
-                </div>
-                <div class="browser-body">
-                    <div class="mockup-nav">
-                        <div class="mockup-logo"></div>
-                        <div class="mockup-links">
-                            <div class="mockup-link"></div>
-                            <div class="mockup-link"></div>
-                            <div class="mockup-link"></div>
+
+                <!-- Prices dashboard grid -->
+                <div class="pricing-dashboard">
+                    <!-- Update Pill status -->
+                    <div class="update-status-wrapper">
+                        <div class="update-pill" id="update-pill-container">
+                            <span id="update-status-dot" class="status-dot loading"></span>
+                            <span id="update-date-text" data-key="updatingLabel">جاري تحديث الأسعار...</span>
                         </div>
                     </div>
-                    <div class="mockup-hero">
-                        <div class="mockup-h1"></div>
-                        <div class="mockup-h1" style="width: 50%;"></div>
-                        <div style="height: 10px;"></div>
-                        <div class="mockup-p1"></div>
-                        <div class="mockup-p2"></div>
-                    </div>
-                    <div class="mockup-cards">
-                        <div class="mockup-card"></div>
-                        <div class="mockup-card"></div>
-                        <div class="mockup-card"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
 
-    <section class="services bg-alt" id="services">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>What I Build</h2>
-                <p>Everything your business needs to win online</p>
-            </div>
-            
-            <div class="services-grid">
-                <!-- Card 1 -->
-                <div class="glass-card service-card reveal" style="transition-delay: 0.1s;">
-                    <div class="service-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
-                    </div>
-                    <h3>Landing Page</h3>
-                    <p>A single high-converting page built to capture leads and turn visitors into customers. Perfect for campaigns.</p>
-                    <div class="service-footer">
-                        <div class="service-price">$149</div>
-                        <div class="service-delivery">⏱ 24hrs</div>
-                    </div>
-                </div>
-                
-                <!-- Card 2 -->
-                <div class="glass-card service-card reveal" style="transition-delay: 0.2s;">
-                    <div class="service-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
-                    </div>
-                    <h3>Starter Website <span class="badge-popular">Most Popular</span></h3>
-                    <p>5-page professional website — home, about, services, contact, blog. Mobile-ready and fast.</p>
-                    <div class="service-footer">
-                        <div class="service-price">$299</div>
-                        <div class="service-delivery">⏱ 48hrs</div>
-                    </div>
-                </div>
-                
-                <!-- Card 3 -->
-                <div class="glass-card service-card reveal" style="transition-delay: 0.3s;">
-                    <div class="service-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-                    </div>
-                    <h3>Business Website</h3>
-                    <p>Full site with CMS, booking system, or product catalog. You control your content without touching code.</p>
-                    <div class="service-footer">
-                        <div class="service-price">$599</div>
-                        <div class="service-delivery">⏱ 72hrs</div>
-                    </div>
-                </div>
-                
-                <!-- Card 4 -->
-                <div class="glass-card service-card reveal" style="transition-delay: 0.4s;">
-                    <div class="service-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-                    </div>
-                    <h3>SEO Setup</h3>
-                    <p>Keyword research, on-page SEO, Google indexing, meta tags, and sitemap. Get found on Google.</p>
-                    <div class="service-footer">
-                        <div class="service-price">$199</div>
-                        <div class="service-delivery">⏱ 48hrs</div>
-                    </div>
-                </div>
-                
-                <!-- Card 5 -->
-                <div class="glass-card service-card reveal" style="transition-delay: 0.5s;">
-                    <div class="service-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-                    </div>
-                    <h3>AI Chatbot Integration</h3>
-                    <p>A custom AI agent added to your website that answers client questions 24/7, qualifies leads, and books appointments.</p>
-                    <div class="service-footer">
-                        <div class="service-price">$149</div>
-                        <div class="service-delivery">⏱ 24hrs</div>
-                    </div>
-                </div>
+                    <!-- Pricing Table -->
+                    <div class="pricing-grid">
+                        <!-- Card 1: Vente Local -->
+                        <article class="price-card">
+                            <div class="card-header-info">
+                                <h3 class="card-category" data-key="venteLocal">بيع الذهب المحلي</h3>
+                                <span class="card-karat" data-key="karat">ذهب 18 قيراط</span>
+                            </div>
+                            <div id="price-venteLocal" class="card-price-range placeholder-shimmer">
+                                <span data-key="loadingPlaceholder">جاري التحميل...</span>
+                            </div>
+                        </article>
 
-                <!-- Card 6 -->
-                <div class="glass-card service-card reveal" style="transition-delay: 0.6s;">
-                    <div class="service-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                    </div>
-                    <h3>Monthly Care Plan <span class="badge-popular">Best Value</span></h3>
-                    <p>Hosting, updates, edits, and priority support. I keep your site perfect every single month.</p>
-                    <div class="service-footer">
-                        <div class="service-price">$49<span>/mo</span></div>
-                        <div class="service-delivery">🔄 Ongoing</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <!-- Card 2: Vente Importation -->
+                        <article class="price-card">
+                            <div class="card-header-info">
+                                <h3 class="card-category" data-key="venteImport">بيع الذهب المستورد</h3>
+                                <span class="card-karat" data-key="karat">ذهب 18 قيراط</span>
+                            </div>
+                            <div id="price-venteImport" class="card-price-range placeholder-shimmer">
+                                <span data-key="loadingPlaceholder">جاري التحميل...</span>
+                            </div>
+                        </article>
 
-    <section class="how-it-works" id="how-it-works">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>How It Works</h2>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-step reveal" style="transition-delay: 0.1s;">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">You tell me about your project</h3>
-                    <p>Fill a short form, I reply in 24hrs</p>
-                </div>
-                <div class="timeline-step reveal" style="transition-delay: 0.2s;">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">I build your site</h3>
-                    <p>Using AI-powered tools for speed and precision</p>
-                </div>
-                <div class="timeline-step reveal" style="transition-delay: 0.3s;">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">You review and approve</h3>
-                    <p>One full round of revisions included</p>
-                </div>
-                <div class="timeline-step reveal" style="transition-delay: 0.4s;">
-                    <div class="step-number">4</div>
-                    <h3 class="step-title">We go live together</h3>
-                    <p>Your site is live in 48hrs, ready to grow</p>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <!-- Card 3: Achat Local -->
+                        <article class="price-card">
+                            <div class="card-header-info">
+                                <h3 class="card-category" data-key="achatLocal">شراء الذهب المحلي</h3>
+                            </div>
+                            <div id="price-achatLocal" class="card-price-range placeholder-shimmer">
+                                <span data-key="loadingPlaceholder">جاري التحميل...</span>
+                            </div>
+                        </article>
 
-    <section class="portfolio bg-alt" id="portfolio">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>My Work</h2>
-                <p>Real projects. Real results.</p>
-            </div>
-            
-            <div class="portfolio-filters reveal">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="website">Websites</button>
-                <button class="filter-btn" data-filter="landing">Landing Pages</button>
-                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
-            </div>
-            
-            <div class="portfolio-grid">
-                <div class="project-card reveal" data-category="website" style="transition-delay: 0.1s;">
-                    <div class="project-overlay">
-                        <div class="project-category">Restaurant Website</div>
-                        <h3 class="project-title">Luminary Eats</h3>
-                        <a href="#" class="project-view">View Project →</a>
-                    </div>
-                </div>
-                
-                <div class="project-card reveal" data-category="website" style="transition-delay: 0.2s;">
-                    <div class="project-overlay">
-                        <div class="project-category">Healthcare Website</div>
-                        <h3 class="project-title">MedCore Clinic</h3>
-                        <a href="#" class="project-view">View Project →</a>
-                    </div>
-                </div>
-                
-                <div class="project-card reveal" data-category="website" style="transition-delay: 0.3s;">
-                    <div class="project-overlay">
-                        <div class="project-category">Education Website</div>
-                        <h3 class="project-title">LearnPath Academy</h3>
-                        <a href="#" class="project-view">View Project →</a>
-                    </div>
-                </div>
-                
-                <div class="project-card reveal" data-category="ecommerce" style="transition-delay: 0.4s;">
-                    <div class="project-overlay">
-                        <div class="project-category">E-commerce Website</div>
-                        <h3 class="project-title">ShopNest</h3>
-                        <a href="#" class="project-view">View Project →</a>
-                    </div>
-                </div>
-                
-                <div class="project-card reveal" data-category="landing" style="transition-delay: 0.5s;">
-                    <div class="project-overlay">
-                        <div class="project-category">Landing Page</div>
-                        <h3 class="project-title">GrowthBoost</h3>
-                        <a href="#" class="project-view">View Project →</a>
-                    </div>
-                </div>
-                
-                <div class="project-card reveal" data-category="website" style="transition-delay: 0.6s;">
-                    <div class="project-overlay">
-                        <div class="project-category">Real Estate Website</div>
-                        <h3 class="project-title">Brickstone Realty</h3>
-                        <a href="#" class="project-view">View Project →</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <!-- Card 4: Achat Importation -->
+                        <article class="price-card">
+                            <div class="card-header-info">
+                                <h3 class="card-category" data-key="achatImport">شراء الذهب المستورد</h3>
+                            </div>
+                            <div id="price-achatImport" class="card-price-range placeholder-shimmer">
+                                <span data-key="loadingPlaceholder">جاري التحميل...</span>
+                            </div>
+                        </article>
 
-    <section class="difference" id="difference">
-        <div class="container">
-            <div class="section-title reveal">
-                <div class="hero-badge" style="margin-bottom: 1rem;">Transformations</div>
-                <h2>See The Difference</h2>
-                <p>Every business deserves a website that works as hard as they do. Here's what that looks like.</p>
-            </div>
-            
-            <div class="diff-grid reveal" style="transition-delay: 0.1s;">
-                <!-- Slider 1 -->
-                <div class="diff-col">
-                    <div class="diff-meta">
-                        <div class="diff-title-row">
-                            <h3>Luminary Eats</h3>
-                            <span class="project-category">Restaurant Website</span>
-                        </div>
-                        <p>Old Facebook page → Professional website</p>
-                    </div>
-                    <div class="comparison-slider">
-                        <!-- After Pane (Underneath) -->
-                        <div class="slider-pane after-pane">
-                            <div class="slider-badge badge-after">After</div>
-                            <div style="width: 100%; height: 100%; min-width: 300px;">
-                                <div class="fake-good-nav">
-                                    <div class="fake-good-logo"></div>
-                                    <div class="fake-good-cta"></div>
-                                </div>
-                                <div class="fake-good-hero">
-                                    <div class="fake-good-h1"></div>
-                                    <div class="fake-good-p1"></div>
-                                    <div class="fake-good-p2"></div>
-                                    <div class="fake-good-btns">
-                                        <div class="fake-good-btn-1"></div>
-                                        <div class="fake-good-btn-2"></div>
-                                    </div>
-                                </div>
-                                <div class="fake-good-content">
-                                    <div class="fake-good-card" style="height: 100px;">
-                                        <div class="fake-good-icon"></div>
-                                        <div class="fake-good-line-1"></div>
-                                        <div class="fake-good-line-2"></div>
-                                    </div>
-                                    <div class="fake-good-card" style="height: 120px;">
-                                        <div class="fake-good-icon"></div>
-                                        <div class="fake-good-line-1"></div>
-                                        <div class="fake-good-line-2"></div>
-                                    </div>
-                                    <div class="fake-good-card" style="height: 90px;">
-                                        <div class="fake-good-icon"></div>
-                                        <div class="fake-good-line-1"></div>
-                                        <div class="fake-good-line-2"></div>
-                                    </div>
-                                </div>
-                                <div class="fake-good-footer">
-                                    <div class="fake-good-logo" style="width: 50px;"></div>
-                                    <div style="display:flex; gap:4px;">
-                                        <div class="fake-bad-nav-item" style="background:#444;"></div>
-                                        <div class="fake-bad-nav-item" style="background:#444;"></div>
-                                    </div>
+                        <!-- Card 5: Occasion (Full Width Row) -->
+                        <article class="price-card-full">
+                            <div class="card-header-info" style="margin-bottom: 0;">
+                                <div>
+                                    <h3 class="card-category" data-key="occasion" style="margin-bottom: 2px;">الذهب المستعمل (بيع فقط)</h3>
+                                    <span class="card-karat" data-key="karat">ذهب 18 قيراط</span>
                                 </div>
                             </div>
-                        </div>
-                        
-                        <!-- Before Pane (On top, clipped) -->
-                        <div class="slider-pane before-pane">
-                            <div class="slider-badge badge-before">Before</div>
-                            <div style="width: 200%; height: 100%; min-width: 600px;">
-                                <div class="fake-bad-nav">
-                                    <div class="fake-bad-nav-item"></div>
-                                    <div class="fake-bad-nav-item"></div>
-                                    <div class="fake-bad-nav-item"></div>
-                                </div>
-                                <div class="fake-bad-hero">
-                                    <div class="fake-bad-h1"></div>
-                                    <div class="fake-bad-btn"></div>
-                                </div>
-                                <div class="fake-bad-content">
-                                    <div class="fake-bad-card"></div>
-                                    <div class="fake-bad-card"></div>
-                                    <div class="fake-bad-card"></div>
-                                </div>
-                                <div class="fake-bad-footer">
-                                    <div class="fake-bad-footer-line"></div>
-                                </div>
+                            <div id="price-occasion" class="card-price-range placeholder-shimmer" style="margin-top: 0;">
+                                <span data-key="loadingPlaceholder">جاري التحميل...</span>
                             </div>
-                        </div>
-                        
-                        <!-- Handle -->
-                        <div class="slider-handle">
-                            <div class="handle-circle">◀ ▶</div>
-                        </div>
+                        </article>
                     </div>
                 </div>
-                
-                <!-- Slider 2 -->
-                <div class="diff-col">
-                    <div class="diff-meta">
-                        <div class="diff-title-row">
-                            <h3>BuildRight Plumbing</h3>
-                            <span class="project-category">Service Business</span>
-                        </div>
-                        <p>No web presence → Lead-generating website</p>
-                    </div>
-                    <div class="comparison-slider">
-                        <!-- After Pane (Underneath) -->
-                        <div class="slider-pane after-pane">
-                            <div class="slider-badge badge-after">After</div>
-                            <div style="width: 100%; height: 100%; min-width: 300px;">
-                                <div class="fake-good-nav">
-                                    <div class="fake-good-logo"></div>
-                                    <div class="fake-good-cta"></div>
-                                </div>
-                                <div class="fake-good-hero">
-                                    <div class="fake-good-h1"></div>
-                                    <div class="fake-good-p1"></div>
-                                    <div class="fake-good-p2"></div>
-                                    <div class="fake-good-btns">
-                                        <div class="fake-good-btn-1"></div>
-                                        <div class="fake-good-btn-2"></div>
-                                    </div>
-                                </div>
-                                <div class="fake-good-content">
-                                    <div class="fake-good-card" style="height: 100px;">
-                                        <div class="fake-good-icon"></div>
-                                        <div class="fake-good-line-1"></div>
-                                        <div class="fake-good-line-2"></div>
-                                    </div>
-                                    <div class="fake-good-card" style="height: 120px;">
-                                        <div class="fake-good-icon"></div>
-                                        <div class="fake-good-line-1"></div>
-                                        <div class="fake-good-line-2"></div>
-                                    </div>
-                                    <div class="fake-good-card" style="height: 90px;">
-                                        <div class="fake-good-icon"></div>
-                                        <div class="fake-good-line-1"></div>
-                                        <div class="fake-good-line-2"></div>
-                                    </div>
-                                </div>
-                                <div class="fake-good-footer">
-                                    <div class="fake-good-logo" style="width: 50px;"></div>
-                                    <div style="display:flex; gap:4px;">
-                                        <div class="fake-bad-nav-item" style="background:#444;"></div>
-                                        <div class="fake-bad-nav-item" style="background:#444;"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Before Pane (On top, clipped) -->
-                        <div class="slider-pane before-pane">
-                            <div class="slider-badge badge-before">Before</div>
-                            <div style="width: 200%; height: 100%; min-width: 600px;">
-                                <div class="fake-bad-nav">
-                                    <div class="fake-bad-nav-item"></div>
-                                    <div class="fake-bad-nav-item"></div>
-                                    <div class="fake-bad-nav-item"></div>
-                                </div>
-                                <div class="fake-bad-hero">
-                                    <div class="fake-bad-h1"></div>
-                                    <div class="fake-bad-btn"></div>
-                                </div>
-                                <div class="fake-bad-content">
-                                    <div class="fake-bad-card"></div>
-                                    <div class="fake-bad-card"></div>
-                                    <div class="fake-bad-card"></div>
-                                </div>
-                                <div class="fake-bad-footer">
-                                    <div class="fake-bad-footer-line"></div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Handle -->
-                        <div class="slider-handle">
-                            <div class="handle-circle">◀ ▶</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div style="text-align: center; margin-top: 1rem;" class="reveal" style="transition-delay: 0.2s;">
-                <p style="margin-bottom: 1.5rem; color: white; font-size: 1.125rem;">Want a transformation like this for your business?</p>
-                <a href="#contact" class="btn btn-primary">Start Your Project →</a>
-            </div>
-        </div>
-    </section>
+            </section>
 
-    <section class="why-choose-me" id="why">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>Why Work With Me</h2>
-            </div>
-            
-            <div class="why-grid">
-                <div class="glass-card why-card reveal" style="transition-delay: 0.1s;">
-                    <div class="why-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                    </div>
-                    <h3>48hr Delivery</h3>
-                    <p>Most agencies take weeks. I deliver in 48 hours without cutting corners.</p>
-                </div>
-                
-                <div class="glass-card why-card reveal" style="transition-delay: 0.2s;">
-                    <div class="why-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
-                    </div>
-                    <h3>AI-Powered Speed</h3>
-                    <p>I use the latest AI tools to build faster and smarter than any traditional developer.</p>
-                </div>
-                
-                <div class="glass-card why-card reveal" style="transition-delay: 0.3s;">
-                    <div class="why-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                    </div>
-                    <h3>Personal Attention</h3>
-                    <p>You work directly with me, not a junior developer or outsourced team.</p>
-                </div>
-                
-                <div class="glass-card why-card reveal" style="transition-delay: 0.4s;">
-                    <div class="why-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
-                    </div>
-                    <h3>Results Focused</h3>
-                    <p>I don't just build pretty sites. I build sites designed to convert visitors into customers.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="pricing bg-alt" id="pricing">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>Simple, Transparent Pricing</h2>
-                <p>No hidden fees. No surprises. Pay once, own it forever.</p>
-            </div>
-            
-            <div class="pricing-grid">
-                <!-- Starter -->
-                <div class="glass-card pricing-card reveal" style="transition-delay: 0.1s;">
-                    <div class="pricing-header">
-                        <div class="pricing-label">Landing Page</div>
-                        <h3>Starter</h3>
-                        <div class="price-amount">$149</div>
-                    </div>
-                    <ul class="pricing-features">
-                        <li>1-page high-converting site</li>
-                        <li>Mobile responsive</li>
-                        <li>Contact form</li>
-                        <li>SEO basics</li>
-                        <li>24hr delivery</li>
-                        <li>1 revision</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-outline">Get Started</a>
-                </div>
-                
-                <!-- Popular -->
-                <div class="glass-card pricing-card featured reveal" style="transition-delay: 0.2s;">
-                    <div class="pricing-header">
-                        <div class="pricing-label">Starter Website</div>
-                        <h3>Popular</h3>
-                        <div class="price-amount">$299</div>
-                    </div>
-                    <ul class="pricing-features">
-                        <li>5-page website</li>
-                        <li>Mobile responsive</li>
-                        <li>Contact form</li>
-                        <li>SEO basics</li>
-                        <li>Google Analytics</li>
-                        <li>48hr delivery</li>
-                        <li>2 revisions</li>
-                        <li>1 month free support</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-primary">Get Started</a>
-                </div>
-                
-                <!-- Pro -->
-                <div class="glass-card pricing-card reveal" style="transition-delay: 0.3s;">
-                    <div class="pricing-header">
-                        <div class="pricing-label">Business Website</div>
-                        <h3>Pro</h3>
-                        <div class="price-amount">$599</div>
-                    </div>
-                    <ul class="pricing-features">
-                        <li>Everything in Starter</li>
-                        <li>CMS integration</li>
-                        <li>Booking or catalog</li>
-                        <li>Blog</li>
-                        <li>Advanced SEO</li>
-                        <li>Google Analytics</li>
-                        <li>72hr delivery</li>
-                        <li>3 revisions</li>
-                        <li>3 months free support</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-outline">Get Started</a>
-                </div>
-            </div>
-            
-            <div class="addons-row reveal" style="transition-delay: 0.4s;">
-                <div class="addon-card">
-                    <div class="addon-info">
-                        <h4>SEO Setup</h4>
-                        <p>One-time setup</p>
-                    </div>
-                    <div class="addon-price">+$199</div>
-                </div>
-                <div class="addon-card">
-                    <div class="addon-info">
-                        <h4>AI Chatbot</h4>
-                        <p>One-time setup</p>
-                    </div>
-                    <div class="addon-price">+$149</div>
-                </div>
-                <div class="addon-card">
-                    <div class="addon-info">
-                        <h4>Care Plan</h4>
-                        <p>Hosting & support</p>
-                    </div>
-                    <div class="addon-price">$49/mo</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="testimonials" id="testimonials">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>What My Clients Say</h2>
-            </div>
-            
-            <div class="testimonials-grid">
-                <div class="glass-card reveal" style="transition-delay: 0.1s;">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-quote">"Aymen delivered our site in less than 2 days. Clean, fast, and exactly what we needed. Highly recommend."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">JR</div>
-                        <div class="author-info">
-                            <h4>James R.</h4>
-                            <p>BuildRight Plumbing</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="glass-card reveal" style="transition-delay: 0.2s;">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-quote">"Our online bookings went up 40% in the first month. Working with Aymen was the best decision we made."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">SM</div>
-                        <div class="author-info">
-                            <h4>Sarah M.</h4>
-                            <p>Luminary Café</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="glass-card reveal" style="transition-delay: 0.3s;">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-quote">"Better than agencies charging 5x more. Fast communication, great results, and he actually cares about your business."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">DK</div>
-                        <div class="author-info">
-                            <h4>David K.</h4>
-                            <p>TechPath Academy</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="results-section" id="results">
-        <div class="container">
-            <div class="section-title reveal">
-                <div class="hero-badge" style="margin-bottom: 1rem;">By The Numbers</div>
-                <h2>Results My Clients Actually See</h2>
-                <p>Fast delivery and great design are only valuable if they drive real business results.</p>
-            </div>
-            
-            <div class="results-grid reveal" style="transition-delay: 0.1s;">
-                <!-- Card 1 -->
-                <div class="result-card">
-                    <div class="result-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6l-9.5 9.5-5-5L1 18"></path><path d="M17 6h6v6"></path></svg>
-                    </div>
-                    <div class="result-number" id="stat1">0</div>
-                    <div class="result-label">Average increase in enquiries</div>
-                    <div class="result-subtext">Reported by service business clients in the first 30 days</div>
-                </div>
-                
-                <!-- Card 2 -->
-                <div class="result-card">
-                    <div class="result-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                    </div>
-                    <div class="result-number" id="stat2">0</div>
-                    <div class="result-label">Average delivery time</div>
-                    <div class="result-subtext">From payment to live website — faster than any agency</div>
-                </div>
-                
-                <!-- Card 3 -->
-                <div class="result-card">
-                    <div class="result-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                    </div>
-                    <div class="result-number" id="stat3">0</div>
-                    <div class="result-label">Projects delivered</div>
-                    <div class="result-subtext">For businesses in the USA, UK, Canada and Australia</div>
-                </div>
-                
-                <!-- Card 4 -->
-                <div class="result-card">
-                    <div class="result-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
-                    </div>
-                    <div class="result-number" id="stat4">0</div>
-                    <div class="result-label">More leads vs social media only</div>
-                    <div class="result-subtext">Businesses with a website convert 3x better than Facebook page only</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="faq bg-alt" id="faq">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>Frequently Asked Questions</h2>
-            </div>
-            
-            <div class="faq-list">
-                <div class="faq-item reveal" style="transition-delay: 0.1s;">
-                    <button class="faq-question">
-                        How fast do you deliver?
-                        <span class="faq-icon"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Most projects are delivered within 48 hours of receiving your content and requirements. Landing pages in 24 hours.</div>
-                    </div>
-                </div>
-                
-                <div class="faq-item reveal" style="transition-delay: 0.15s;">
-                    <button class="faq-question">
-                        What do I need to provide?
-                        <span class="faq-icon"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Just your logo, brand colors, text content, and any images. If you don't have these I can help you figure it out.</div>
-                    </div>
-                </div>
-                
-                <div class="faq-item reveal" style="transition-delay: 0.2s;">
-                    <button class="faq-question">
-                        Do you offer revisions?
-                        <span class="faq-icon"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Yes — every package includes at least one full round of revisions. I want you to love the result.</div>
-                    </div>
-                </div>
-                
-                <div class="faq-item reveal" style="transition-delay: 0.25s;">
-                    <button class="faq-question">
-                        How do I pay?
-                        <span class="faq-icon"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">I accept Stripe, PayPal, and Wise. 50% upfront, 50% on delivery. Simple and secure.</div>
-                    </div>
-                </div>
-                
-                <div class="faq-item reveal" style="transition-delay: 0.3s;">
-                    <button class="faq-question">
-                        Will my site work on mobile?
-                        <span class="faq-icon"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">100%. Every site I build is fully responsive and tested on mobile, tablet, and desktop.</div>
-                    </div>
-                </div>
-                
-                <div class="faq-item reveal" style="transition-delay: 0.35s;">
-                    <button class="faq-question">
-                        Can I update the site myself?
-                        <span class="faq-icon"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Business plan sites include a CMS so you can edit content yourself with no coding needed.</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-title reveal">
-                <h2>Let's Build Something Great</h2>
-                <p>Tell me about your project and I'll get back to you within 24 hours — usually much faster.</p>
-            </div>
-            
-            <div class="contact-grid">
-                <div class="glass-card reveal">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" class="form-control" placeholder="Full Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" class="form-control" placeholder="Business Name">
-                        </div>
-                        <div class="form-group full">
-                            <input type="email" class="form-control" placeholder="Email Address" required>
-                        </div>
-                        <div class="form-group">
-                            <select class="form-control" required>
-                                <option value="" disabled selected>Service Needed</option>
-                                <option value="landing">Landing Page</option>
-                                <option value="starter">Starter Website</option>
-                                <option value="business">Business Website</option>
-                                <option value="seo">SEO Setup</option>
-                                <option value="ai">AI Chatbot</option>
-                                <option value="care">Care Plan</option>
-                                <option value="notsure">Not Sure</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <select class="form-control" required>
-                                <option value="" disabled selected>Budget</option>
-                                <option value="under200">Under $200</option>
-                                <option value="200-400">$200 - $400</option>
-                                <option value="400-700">$400 - $700</option>
-                                <option value="700+">$700+</option>
-                            </select>
-                        </div>
-                        <div class="form-group full">
-                            <textarea class="form-control" placeholder="Message or Project Details..." required></textarea>
-                        </div>
-                        <div class="form-group full">
-                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message →</button>
-                        </div>
-                    </form>
-                    <div class="form-message" id="formMessage">
-                        Thanks! I'll get back to you within 24 hours.
+            <!-- COLUMN B: Instagram QR & Contact -->
+            <section class="col-right">
+                <article class="promo-card">
+                    <h2 class="promo-title" data-key="socialLabel">تابعونا على إنستغرام</h2>
+                    
+                    <!-- Instagram Custom Gold-styled QR Code (Dynamic API) -->
+                    <div class="qr-wrapper">
+                        <a href="https://instagram.com/bijouterie_kamel_ameghchouche" id="qr-instagram-link" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram Profile">
+                            <img class="qr-code-img" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=d4af37&bgcolor=121212&data=https://instagram.com/bijouterie_kamel_ameghchouche" alt="Instagram Profile QR Code" id="qr-code-img">
+                        </a>
                     </div>
                     
-                    <div style="text-align: center; margin-top: 16px; font-size: 13px; color: #A0A0B8;">
-                        Prefer to talk first? <a href="https://calendly.com/aymenbuilds/free-call" target="_blank" style="color: #4361EE; text-decoration: underline;">Book a free 15-min call</a> — no commitment, no pressure.
-                    </div>
-                </div>
-                
-                <div class="contact-info-cards reveal" style="transition-delay: 0.2s;">
-                    <div class="info-card">
-                        <div class="info-card-icon">📧</div>
-                        <p>contact@aymenbuilds.com</p>
-                    </div>
-                    <div class="info-card">
-                        <div class="info-card-icon">⚡</div>
-                        <p>Average reply time: under 4 hours</p>
-                    </div>
-                    <div class="info-card">
-                        <div class="info-card-icon">🌍</div>
-                        <p>Working with clients in USA, UK, Canada & Australia</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <a href="https://instagram.com/bijouterie_kamel_ameghchouche" id="text-instagram-link" class="instagram-handle" target="_blank" rel="noopener noreferrer">@bijouterie_kamel_ameghchouche</a>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#" class="nav-logo">
-                        <span class="logo-icon">⚡</span>
-                        Aymen Builds
-                    </a>
-                    <p class="footer-tagline">I build websites that grow your business</p>
-                </div>
-                
-                <div>
-                    <h4>Quick Links</h4>
-                    <div class="footer-links">
-                        <a href="#services">Services</a>
-                        <a href="#portfolio">Work</a>
-                        <a href="#pricing">Pricing</a>
-                        <a href="#contact">Contact</a>
+                    <!-- Mini Contact list -->
+                    <div class="contact-mini-info">
+                        <!-- Phone link -->
+                        <div class="mini-info-item">
+                            <span class="mini-info-label" data-key="phoneLabel">الهاتف:</span>
+                            <span class="mini-info-value"><a href="tel:+213661220304" id="phone-link">06.61.22.03.04</a></span>
+                        </div>
                     </div>
-                </div>
-                
-                <div>
-                    <h4>Get in touch</h4>
-                    <div class="footer-links">
-                        <a href="mailto:contact@aymenbuilds.com">contact@aymenbuilds.com</a>
+
+                    <!-- Call To Action buttons -->
+                    <div class="cta-btns">
+                        <!-- WhatsApp button -->
+                        <a href="https://wa.me/213661220304" id="whatsapp-btn" class="cta-btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align: middle;">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.167 1.448 4.767 1.449 5.482 0 9.944-4.461 9.947-9.948.002-2.657-1.026-5.155-2.896-7.027A9.873 9.873 0 0 0 12.004 1.84c-5.486 0-9.948 4.462-9.951 9.95-.001 1.81.474 3.578 1.377 5.148l-1.005 3.673 3.759-.986zm11.367-7.64c-.301-.15-1.786-.881-2.062-.982-.277-.1-.478-.15-.679.15-.201.3-.778.982-.954 1.181-.176.2-.352.225-.653.075-.301-.15-1.272-.469-2.423-1.495-.895-.798-1.5-1.784-1.676-2.084-.176-.3-.019-.462.13-.611.135-.135.302-.35.452-.526.15-.175.201-.3.301-.5.101-.2.051-.376-.025-.526-.076-.15-.679-1.636-.93-2.244-.244-.587-.492-.507-.679-.517-.176-.01-.378-.01-.578-.01-.2 0-.527.075-.803.376-.277.3-1.054 1.029-1.054 2.509 0 1.48 1.079 2.906 1.229 3.107.15.2 2.124 3.244 5.145 4.549.718.311 1.278.497 1.716.637.721.23 1.378.197 1.9.12.581-.088 1.786-.731 2.038-1.438.251-.707.251-1.313.176-1.438-.075-.125-.276-.201-.577-.351z"/>
+                            </svg>
+                            <span data-key="contactBtn">واتساب</span>
+                        </a>
+                        
+                        <!-- Call button -->
+                        <a href="tel:+213661220304" id="call-btn" class="cta-btn btn-call">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align: middle;">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span data-key="callBtn">اتصل بنا</span>
+                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 Aymen Builds. Built with AI. Designed for results.</p>
-            </div>
+                </article>
+            </section>
+
         </div>
+    </div>
+
+    <!-- Passcode dialog prompt -->
+    <dialog id="passcode-dialog" class="admin-modal">
+        <form method="dialog" onsubmit="handlePasscodeSubmit(event)">
+            <h3 data-key="adminBtn">🔑 الإدارة</h3>
+            <div class="form-group">
+                <label for="passcode-input" data-key="passcodeLabel">أدخل رمز الدخول:</label>
+                <input type="password" id="passcode-input" required placeholder="••••" style="text-align: center; letter-spacing: 5px;">
+                <p id="passcode-error" class="form-error" data-key="adminPinError" style="display: none;"></p>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="form-btn btn-close" onclick="closeDialog('passcode-dialog')" data-key="cancelBtn">إلغاء</button>
+                <button type="submit" class="form-btn btn-save" data-key="submitBtn">تأكيد</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Admin Price Override Dashboard Dialog -->
+    <dialog id="admin-dialog" class="admin-modal admin-large-modal">
+        <form method="dialog" onsubmit="handleAdminSave(event)">
+            <h3 data-key="adminTitle">لوحة التحكم بالأسعار</h3>
+            
+            <!-- Price Source Radio selector -->
+            <div class="form-section">
+                <h4 data-key="priceSource">مصدر الأسعار:</h4>
+                <div class="source-toggle">
+                    <label>
+                        <input type="radio" name="price-source" value="sheet" id="source-sheet" checked onchange="toggleSourceFields()">
+                        <span data-key="sourceSheet">مزامنة جوجل شيت</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="price-source" value="manual" id="source-manual" onchange="toggleSourceFields()">
+                        <span data-key="sourceManual">إدخال يدوي (تجاوز)</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- CSV url input -->
+            <div class="form-section" id="sheet-url-section">
+                <div class="form-group">
+                    <label for="sheet-url-input" data-key="sheetUrlLabel">رابط CSV لجوجل شيت:</label>
+                    <input type="url" id="sheet-url-input" placeholder="https://docs.google.com/spreadsheets/d/.../pub?output=csv">
+                </div>
+            </div>
+
+            <!-- Manual input overrides -->
+            <div class="form-section" id="manual-prices-section" style="display: none;">
+                <div class="admin-price-inputs">
+                    <!-- Vente Local -->
+                    <div class="price-input-row">
+                        <span class="price-row-title" data-key="venteLocal">بيع الذهب المحلي</span>
+                        <input type="number" id="input-venteLocal-min" placeholder="Min" required>
+                        <input type="number" id="input-venteLocal-max" placeholder="Max" required>
+                    </div>
+                    <!-- Vente Import -->
+                    <div class="price-input-row">
+                        <span class="price-row-title" data-key="venteImport">بيع الذهب المستورد</span>
+                        <input type="number" id="input-venteImport-min" placeholder="Min" required>
+                        <input type="number" id="input-venteImport-max" placeholder="Max" required>
+                    </div>
+                    <!-- Achat Local -->
+                    <div class="price-input-row">
+                        <span class="price-row-title" data-key="achatLocal">شراء الذهب المحلي</span>
+                        <input type="number" id="input-achatLocal-min" placeholder="Min" required>
+                        <input type="number" id="input-achatLocal-max" placeholder="Max" required>
+                    </div>
+                    <!-- Achat Import -->
+                    <div class="price-input-row">
+                        <span class="price-row-title" data-key="achatImport">شراء الذهب المستورد</span>
+                        <input type="number" id="input-achatImport-min" placeholder="Min" required>
+                        <input type="number" id="input-achatImport-max" placeholder="Max" required>
+                    </div>
+                    <!-- Occasion -->
+                    <div class="price-input-row">
+                        <span class="price-row-title" data-key="occasion">الذهب المستعمل (بيع فقط)</span>
+                        <input type="number" id="input-occasion-price" placeholder="السعر" required style="grid-column: span 2;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer modal form actions -->
+            <div class="form-actions">
+                <button type="button" class="form-btn btn-close" onclick="closeDialog('admin-dialog')" data-key="cancelBtn">إلغاء</button>
+                <button type="submit" class="form-btn btn-save" data-key="saveBtn">حفظ التغييرات</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-copyright" id="footer-copy" data-key="footerText">© 2026 مجوهرات كامل أمغشوش. جميع الحقوق محفوظة.</div>
     </footer>
 
+    <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Page Loader
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                const loader = document.getElementById('pageLoader');
-                loader.classList.add('fade-out');
-                setTimeout(() => {
-                    loader.style.display = 'none';
-                }, 500);
-            }, 1200);
-        });
+        /**
+         * BIJOUTERIE KAMEL AMEGHCHOUCHE - LIVE PRICES & TRANSLATION SYSTEM
+         */
 
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                    // Close mobile menu if open
-                    if (navbar.classList.contains('mobile-open')) {
-                        navbar.classList.remove('mobile-open');
-                        mobileToggle.textContent = '☰';
-                    }
-                }
-            });
-        });
+        // =========================================================================
+        // 1. LIVE GOOGLE SHEET CSV URL PLACEHOLDER
+        // =========================================================================
+        // Default Google Sheet CSV URL (can also be edited dynamically in the Admin panel!)
+        const SHEET_CSV_URL = "PASTE_YOUR_PUBLISHED_CSV_LINK_HERE";
 
-        // Navbar scroll behavior
-        const navbar = document.getElementById('navbar');
-        let lastScrollY = window.scrollY;
+        // Default Admin Passcode (Pin)
+        const ADMIN_PASSCODE = "1234";
 
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-
-            if (window.scrollY > lastScrollY && window.scrollY > 100) {
-                navbar.classList.add('hidden'); // Scroll down, hide navbar
-            } else {
-                navbar.classList.remove('hidden'); // Scroll up, show navbar
-            }
-            lastScrollY = window.scrollY;
-        });
-
-        // Mobile Menu Toggle
-        const mobileToggle = document.getElementById('mobileToggle');
-        mobileToggle.addEventListener('click', () => {
-            navbar.classList.toggle('mobile-open');
-            if (navbar.classList.contains('mobile-open')) {
-                mobileToggle.textContent = '✕';
-            } else {
-                mobileToggle.textContent = '☰';
-            }
-        });
-
-        // Intersection Observer for Reveal Animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: "0px 0px -50px 0px"
+        // =========================================================================
+        // 2. FALLBACK/DEFAULT PRICES ( Algeria Gold 18K in DA )
+        // =========================================================================
+        const FALLBACK_PRICES = {
+            venteLocal: { min: 11000, max: 12500 },
+            venteImport: { min: 13500, max: 15500 },
+            achatLocal: { min: 8800, max: 9500 },
+            achatImport: { min: 9500, max: 10200 },
+            occasion: { min: 9000, max: 10000 }
         };
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
+        const getFallbackDate = () => {
+            const today = new Date();
+            const dd = String(today.getDate()).padStart(2, '0');
+            const mm = String(today.getMonth() + 1).padStart(2, '0');
+            const yyyy = today.getFullYear();
+            return `${dd}/${mm}/${yyyy}`;
+        };
+
+        // =========================================================================
+        // 3. TRANSLATION DICTIONARY
+        // =========================================================================
+        const translations = {
+            fr: {
+                storeName: "Bijouterie Kamel Ameghchouche",
+                tagline: "Bijoux en or — Achat, Vente, Occasion",
+                pricingTitle: "Prix de l'Or du Jour",
+                updatingLabel: "Mise à jour des prix en cours...",
+                updateDate: "Prix mis à jour le : {date}",
+                venteLocal: "Vente Or Local",
+                venteImport: "Vente Or Importation",
+                achatLocal: "Achat Or Local",
+                achatImport: "Achat Or Importation",
+                occasion: "Occasion (Vente)",
+                karat: "Or 18k",
+                loadingPlaceholder: "En cours...",
+                errorMsg: "Prix en cours de mise à jour, veuillez réessayer",
+                visitTitle: "Notre Bijouterie",
+                phoneLabel: "Téléphone:",
+                socialLabel: "Suivez-nous sur Instagram",
+                contactBtn: "WhatsApp",
+                callBtn: "Appeler",
+                footerText: "© 2026 Bijouterie Kamel Ameghchouche. Tous droits réservés.",
+                currency: "DA",
+                adminBtn: "🔑 Admin",
+                adminTitle: "Contrôle des Prix",
+                passcodeLabel: "Entrez le code d'accès :",
+                submitBtn: "Valider",
+                cancelBtn: "Annuler",
+                saveBtn: "Enregistrer",
+                priceSource: "Source des prix :",
+                sourceSheet: "Sync Google Sheet",
+                sourceManual: "Saisie Manuelle (Local)",
+                sheetUrlLabel: "URL CSV de la Google Sheet :",
+                adminPinError: "Code d'accès incorrect !",
+                minPriceLabel: "Prix Min",
+                maxPriceLabel: "Prix Max",
+                dateLabelForm: "Date de mise à jour :"
+            },
+            ar: {
+                storeName: "مجوهرات كامل أمغشوش",
+                tagline: "مجوهرات ذهبية — بيع، شراء، مستعمل",
+                pricingTitle: "أسعار الذهب اليومية",
+                updatingLabel: "جاري تحديث الأسعار...",
+                updateDate: "آخر تحديث للأسعار: {date}",
+                venteLocal: "بيع الذهب المحلي",
+                venteImport: "بيع الذهب المستورد",
+                achatLocal: "شراء الذهب المحلي",
+                achatImport: "شراء الذهب المستورد",
+                occasion: "الذهب المستعمل (بيع فقط)",
+                karat: "ذهب 18 قيراط",
+                loadingPlaceholder: "جاري التحميل...",
+                errorMsg: "الأسعار قيد التحديث، يرجى المحاولة لاحقاً",
+                visitTitle: "مجوهراتنا",
+                phoneLabel: "الهاتف:",
+                socialLabel: "تابعونا على إنستغرام",
+                contactBtn: "واتساب",
+                callBtn: "اتصل بنا",
+                footerText: "© 2026 مجوهرات كامل أمغشوش. جميع الحقوق محفوظة.",
+                currency: "DA",
+                adminBtn: "🔑 الإدارة",
+                adminTitle: "لوحة التحكم بالأسعار",
+                passcodeLabel: "أدخل رمز الدخول:",
+                submitBtn: "تأكيد",
+                cancelBtn: "إلغاء",
+                saveBtn: "حفظ التغييرات",
+                priceSource: "مصدر الأسعار:",
+                sourceSheet: "مزامنة جوجل شيت",
+                sourceManual: "إدخال يدوي (تجاوز)",
+                sheetUrlLabel: "رابط CSV لجوجل شيت:",
+                adminPinError: "رمز الدخول غير صحيح !",
+                minPriceLabel: "السعر الأدنى",
+                maxPriceLabel: "السعر الأقصى",
+                dateLabelForm: "تاريخ التحديث:"
+            }
+        };
+
+        // Initialize state (Default: Arabic)
+        let currentLang = 'ar';
+        let currentPrices = JSON.parse(JSON.stringify(FALLBACK_PRICES)); 
+        let lastUpdatedDate = "";
+        
+        // Active URL configured
+        let activeSheetUrl = SHEET_CSV_URL;
+        let isLocalOverrideActive = false;
+
+        function handleLogoError() {
+            const img = document.getElementById('logo-img');
+            const svg = document.getElementById('logo-svg');
+            if (img && svg) {
+                img.style.display = 'none';
+                svg.style.display = 'block';
+            }
+        }
+
+        // =========================================================================
+        // 4. TRANSLATION ENGINE
+        // =========================================================================
+        function changeLanguage(lang) {
+            if (lang !== 'fr' && lang !== 'ar') return;
+            currentLang = lang;
+
+            const html = document.documentElement;
+            html.setAttribute('lang', lang);
+            html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+            // Toggle active classes on language buttons
+            document.getElementById('lang-btn-fr').classList.toggle('active', lang === 'fr');
+            document.getElementById('lang-btn-ar').classList.toggle('active', lang === 'ar');
+
+            // Update text for all elements with data-key
+            const translatableElements = document.querySelectorAll('[data-key]');
+            translatableElements.forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (translations[lang][key]) {
+                    el.textContent = translations[lang][key];
                 }
             });
-        }, observerOptions);
 
-        document.querySelectorAll('.reveal').forEach(el => {
-            observer.observe(el);
-        });
+            // Update WhatsApp, Call and Phone numbers dynamically
+            const phoneLink = document.getElementById('phone-link');
+            if (phoneLink) {
+                phoneLink.href = "tel:+213661220304";
+                phoneLink.textContent = "06.61.22.03.04";
+            }
+            const waBtn = document.getElementById('whatsapp-btn');
+            if (waBtn) {
+                waBtn.href = lang === 'ar'
+                    ? "https://wa.me/213661220304?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85"
+                    : "https://wa.me/213661220304?text=Bonjour";
+            }
+            const callBtn = document.getElementById('call-btn');
+            if (callBtn) {
+                callBtn.href = "tel:+213661220304";
+            }
 
-        // Portfolio Filtering
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const projectCards = document.querySelectorAll('.project-card');
+            // Update Page Title and Meta Description
+            document.title = lang === 'ar' 
+                ? "مجوهرات كامل أمغشوش - أسعار الذهب اليومية باتنة" 
+                : "Bijouterie Kamel Ameghchouche - Prix de l'Or en Temps Réel Batna";
+            
+            document.getElementById('meta-description').setAttribute('content', lang === 'ar'
+                ? "اكتشف أسعار الذهب اليومية في باتنة عند مجوهرات كامل أمغشوش. بيع وشراء الذهب المحلي والمستورد 18 قيراط في الوقت الفعلي."
+                : "Découvrez les prix de l'or du jour à Batna chez Bijouterie Kamel Ameghchouche. Vente et achat d'or local et d'importation 18k en temps réel."
+            );
 
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Update active class
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                
-                const filterValue = btn.getAttribute('data-filter');
-                
-                projectCards.forEach(card => {
-                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
-                        card.classList.remove('hidden');
-                        setTimeout(() => {
-                            card.style.opacity = '1';
-                            card.style.transform = 'scale(1)';
-                        }, 10);
+            // Redraw prices and date label
+            renderPrices();
+            updateDateUI();
+        }
+
+        function formatPrice(number) {
+            const formatted = number.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+            const currency = translations[currentLang].currency;
+            return `${formatted} ${currency}`;
+        }
+
+        function renderPrices() {
+            const categories = ['venteLocal', 'venteImport', 'achatLocal', 'achatImport', 'occasion'];
+            categories.forEach(cat => {
+                const priceContainer = document.getElementById(`price-${cat}`);
+                if (priceContainer) {
+                    priceContainer.classList.remove('placeholder-shimmer');
+                    
+                    const min = currentPrices[cat].min;
+                    const max = currentPrices[cat].max;
+                    
+                    if (min) {
+                        if (cat === 'occasion') {
+                            priceContainer.textContent = formatPrice(min);
+                        } else if (max) {
+                            priceContainer.textContent = `${formatPrice(min)} - ${formatPrice(max)}`;
+                        } else {
+                            priceContainer.textContent = formatPrice(min);
+                        }
                     } else {
-                        card.style.opacity = '0';
-                        card.style.transform = 'scale(0.95)';
-                        setTimeout(() => {
-                            card.classList.add('hidden');
-                        }, 400); // Wait for transition
+                        priceContainer.textContent = translations[currentLang].loadingPlaceholder;
+                        priceContainer.classList.add('placeholder-shimmer');
+                    }
+                }
+            });
+        }
+
+        function updateDateUI() {
+            const dateLabel = document.getElementById('update-date-text');
+            const todayDate = getFallbackDate();
+            const template = translations[currentLang].updateDate;
+            dateLabel.textContent = template.replace('{date}', todayDate);
+        }
+
+        // =========================================================================
+        // 5. GOOGLE SHEET PARSER & SYNC LOGIC
+        // =========================================================================
+        
+        function matchCategory(csvCategory) {
+            if (!csvCategory) return null;
+            const cat = csvCategory.toLowerCase().trim();
+            
+            if (cat.includes('vente') && (cat.includes('local') || cat.includes('dz') || cat.includes('بلدي') || cat.includes('محل'))) {
+                return 'venteLocal';
+            }
+            if (cat.includes('vente') && (cat.includes('import') || cat.includes('خارجي') || cat.includes('مستورد') || cat.includes('شين'))) {
+                return 'venteImport';
+            }
+            if (cat.includes('achat') && (cat.includes('local') || cat.includes('dz') || cat.includes('بلدي') || cat.includes('محل'))) {
+                return 'achatLocal';
+            }
+            if (cat.includes('achat') && (cat.includes('import') || cat.includes('خارجي') || cat.includes('مستورد') || cat.includes('شين'))) {
+                return 'achatImport';
+            }
+            if (cat.includes('occasion') || cat.includes('مستعمل') || cat.includes('قديم') || cat.includes('casses') || cat.includes('casse')) {
+                return 'occasion';
+            }
+
+            if (cat === 'vente local' || cat === 'vente or local') return 'venteLocal';
+            if (cat === 'vente import' || cat === 'vente or import') return 'venteImport';
+            if (cat === 'achat local' || cat === 'achat or local') return 'achatLocal';
+            if (cat === 'achat import' || cat === 'achat or import') return 'achatImport';
+            if (cat === 'occasion') return 'occasion';
+
+            return null;
+        }
+
+        function parseCSV(text) {
+            const lines = text.split(/\r?\n/);
+            if (lines.length === 0) return [];
+            
+            const header = lines[0];
+            const commaCount = (header.match(/,/g) || []).length;
+            const semicolonCount = (header.match(/;/g) || []).length;
+            const delimiter = commaCount >= semicolonCount ? ',' : ';';
+            
+            const result = [];
+            for (let i = 1; i < lines.length; i++) {
+                const line = lines[i].trim();
+                if (!line) continue;
+                
+                let columns;
+                if (delimiter === ',') {
+                    columns = line.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/);
+                } else {
+                    columns = line.split(/;(?=(?:(?:[^"]*"){2})*[^"]*$)/);
+                }
+                
+                if (columns.length >= 3) {
+                    const category = columns[0].replace(/^"|"$/g, '').trim();
+                    const minPrice = columns[1].replace(/^"|"$/g, '').trim();
+                    const maxPrice = columns[2].replace(/^"|"$/g, '').trim();
+                    const lastUpdated = columns[3] ? columns[3].replace(/^"|"$/g, '').trim() : '';
+                    result.push({ category, minPrice, maxPrice, lastUpdated });
+                }
+            }
+            return result;
+        }
+
+        function sanitizePrice(priceStr) {
+            if (!priceStr) return 0;
+            const cleaned = priceStr.toString().replace(/\s/g, '').replace(/da/gi, '').replace(/[^\d]/g, '');
+            return parseInt(cleaned, 10) || 0;
+        }
+
+        async function fetchPrices() {
+            const dot = document.getElementById('update-status-dot');
+            const errorBanner = document.getElementById('error-banner');
+            
+            // If Local Override is chosen, bypass fetching
+            if (isLocalOverrideActive) {
+                console.log("Bijouterie System: Manual Local Override active. Skipping fetch.");
+                loadManualPrices();
+                return;
+            }
+
+            if (activeSheetUrl === "PASTE_YOUR_PUBLISHED_CSV_LINK_HERE" || !activeSheetUrl.startsWith('http')) {
+                console.warn("Bijouterie Alert: Google Sheets URL is not configured. Displaying default prices.");
+                currentPrices = FALLBACK_PRICES;
+                lastUpdatedDate = getFallbackDate();
+                dot.className = "status-dot";
+                updateDateUI();
+                renderPrices();
+                return;
+            }
+
+            try {
+                dot.className = "status-dot loading";
+                errorBanner.style.display = 'none';
+
+                const response = await fetch(activeSheetUrl + "?t=" + new Date().getTime());
+                if (!response.ok) {
+                    throw new Error("HTTP error " + response.status);
+                }
+
+                const csvText = await response.text();
+                const parsedData = parseCSV(csvText);
+
+                if (parsedData.length === 0) {
+                    throw new Error("No data parsed from CSV");
+                }
+
+                let dateFound = "";
+                let successfullyMapped = 0;
+
+                parsedData.forEach(row => {
+                    const mappedKey = matchCategory(row.category);
+                    if (mappedKey) {
+                        const min = sanitizePrice(row.minPrice);
+                        const max = sanitizePrice(row.maxPrice);
+                        if (min > 0 && max > 0) {
+                            currentPrices[mappedKey] = { min, max };
+                            successfullyMapped++;
+                        }
+                        if (row.lastUpdated && !dateFound) {
+                            dateFound = row.lastUpdated.trim();
+                        }
                     }
                 });
-            });
-        });
 
-        // FAQ Accordion
-        document.querySelectorAll('.faq-question').forEach(button => {
-            button.addEventListener('click', () => {
-                const faqItem = button.parentElement;
-                const faqAnswer = button.nextElementSibling;
-                const isActive = faqItem.classList.contains('active');
-
-                // Close all others
-                document.querySelectorAll('.faq-item').forEach(item => {
-                    item.classList.remove('active');
-                    item.querySelector('.faq-answer').style.maxHeight = null;
-                });
-
-                // Toggle current
-                if (!isActive) {
-                    faqItem.classList.add('active');
-                    faqAnswer.style.maxHeight = faqAnswer.scrollHeight + "px";
+                if (successfullyMapped === 0) {
+                    throw new Error("CSV rows did not match expected categories");
                 }
-            });
-        });
 
-        // Form Submit
-        const contactForm = document.getElementById('contactForm');
-        const formMessage = document.getElementById('formMessage');
-        
-        if (contactForm) {
-            contactForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                contactForm.style.display = 'none';
-                formMessage.style.display = 'block';
-            });
-        }
+                lastUpdatedDate = dateFound || getFallbackDate();
+                dot.className = "status-dot";
+                updateDateUI();
+                renderPrices();
 
-        // Cursor Dot Follower
-        const cursorDot = document.querySelector('.cursor-dot');
-        
-        if (window.matchMedia("(pointer: fine)").matches) {
-            let cursorX = 0;
-            let cursorY = 0;
-            let targetX = 0;
-            let targetY = 0;
-
-            document.addEventListener('mousemove', (e) => {
-                targetX = e.clientX;
-                targetY = e.clientY;
-            });
-
-            function updateCursor() {
-                cursorX += (targetX - cursorX) * 0.2;
-                cursorY += (targetY - cursorY) * 0.2;
+            } catch (err) {
+                console.error("Bijouterie Price Sync Error:", err);
+                dot.className = "status-dot error";
+                errorBanner.style.display = 'flex';
                 
-                cursorDot.style.left = cursorX + 'px';
-                cursorDot.style.top = cursorY + 'px';
-                
-                requestAnimationFrame(updateCursor);
+                // Fallback
+                currentPrices = FALLBACK_PRICES;
+                lastUpdatedDate = getFallbackDate();
+                updateDateUI();
+                renderPrices();
             }
-            updateCursor();
-
-            const interactiveElements = document.querySelectorAll('a, button, input, select, textarea, .faq-question, .filter-btn');
-            interactiveElements.forEach(el => {
-                el.addEventListener('mouseenter', () => {
-                    cursorDot.style.transform = 'translate(-50%, -50%) scale(1.5)';
-                    cursorDot.style.backgroundColor = 'transparent';
-                    cursorDot.style.border = '1px solid var(--accent-blue)';
-                });
-                el.addEventListener('mouseleave', () => {
-                    cursorDot.style.transform = 'translate(-50%, -50%) scale(1)';
-                    cursorDot.style.backgroundColor = 'var(--accent-blue)';
-                    cursorDot.style.border = 'none';
-                });
-            });
-        }
-        // Comparison Slider
-        function initSlider(slider) {
-            const handle = slider.querySelector('.slider-handle');
-            const beforePane = slider.querySelector('.before-pane');
-            let isDragging = false;
-
-            handle.addEventListener('mousedown', () => isDragging = true);
-            window.addEventListener('mouseup', () => isDragging = false);
-            window.addEventListener('mousemove', (e) => {
-                if (!isDragging) return;
-                const rect = slider.getBoundingClientRect();
-                let x = e.clientX - rect.left;
-                x = Math.max(0, Math.min(x, rect.width));
-                const pct = (x / rect.width) * 100;
-                handle.style.left = pct + '%';
-                beforePane.style.width = pct + '%';
-            });
-
-            handle.addEventListener('touchstart', () => isDragging = true);
-            window.addEventListener('touchend', () => isDragging = false);
-            window.addEventListener('touchmove', (e) => {
-                if (!isDragging) return;
-                const rect = slider.getBoundingClientRect();
-                let x = e.touches[0].clientX - rect.left;
-                x = Math.max(0, Math.min(x, rect.width));
-                const pct = (x / rect.width) * 100;
-                handle.style.left = pct + '%';
-                beforePane.style.width = pct + '%';
-            });
         }
 
-        document.querySelectorAll('.comparison-slider').forEach(initSlider);
-        // Stats Count Up
-        function countUp(el, target, duration, suffix) {
-            let start = 0;
-            const increment = target / (duration / 16);
-            const timer = setInterval(() => {
-                start += increment;
-                if (start >= target) {
-                    el.textContent = target + suffix;
-                    clearInterval(timer);
-                } else {
-                    el.textContent = Math.floor(start) + suffix;
-                }
-            }, 16);
-        }
-
-        const statsObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    countUp(document.getElementById('stat1'), 40, 1500, '%');
-                    countUp(document.getElementById('stat2'), 48, 1500, 'hrs');
-                    countUp(document.getElementById('stat3'), 50, 1500, '+');
-                    countUp(document.getElementById('stat4'), 3, 1500, 'x');
-                    statsObserver.disconnect();
-                }
-            });
-        });
+        // =========================================================================
+        // 6. ADMIN SYSTEM LOGIC
+        // =========================================================================
         
-        const resultsSection = document.querySelector('.results-section');
-        if (resultsSection) {
-            statsObserver.observe(resultsSection);
+        function openPasscodeModal() {
+            document.getElementById('passcode-input').value = "";
+            document.getElementById('passcode-error').style.display = "none";
+            document.getElementById('passcode-dialog').showModal();
         }
+
+        function closeDialog(id) {
+            document.getElementById(id).close();
+        }
+
+        function handlePasscodeSubmit(e) {
+            e.preventDefault();
+            const input = document.getElementById('passcode-input').value;
+            const errorLabel = document.getElementById('passcode-error');
+
+            if (input === ADMIN_PASSCODE) {
+                closeDialog('passcode-dialog');
+                openAdminPanel();
+            } else {
+                errorLabel.textContent = translations[currentLang].adminPinError;
+                errorLabel.style.display = "block";
+            }
+        }
+
+        function openAdminPanel() {
+            // Load current configuration values into inputs
+            document.getElementById('sheet-url-input').value = activeSheetUrl === "PASTE_YOUR_PUBLISHED_CSV_LINK_HERE" ? "" : activeSheetUrl;
+            
+            // Set source radio status
+            document.getElementById('source-sheet').checked = !isLocalOverrideActive;
+            document.getElementById('source-manual').checked = isLocalOverrideActive;
+            
+            // Fill price overrides in inputs
+            const categories = ['venteLocal', 'venteImport', 'achatLocal', 'achatImport'];
+            categories.forEach(cat => {
+                document.getElementById(`input-${cat}-min`).value = currentPrices[cat].min;
+                document.getElementById(`input-${cat}-max`).value = currentPrices[cat].max;
+            });
+            
+            // Set occasion price
+            document.getElementById('input-occasion-price').value = currentPrices.occasion.min;
+
+            toggleSourceFields();
+            document.getElementById('admin-dialog').showModal();
+        }
+
+        function toggleSourceFields() {
+            const isManual = document.getElementById('source-manual').checked;
+            document.getElementById('sheet-url-section').style.display = isManual ? 'none' : 'block';
+            document.getElementById('manual-prices-section').style.display = isManual ? 'block' : 'none';
+        }
+
+        function handleAdminSave(e) {
+            e.preventDefault();
+            
+            const isManualSelected = document.getElementById('source-manual').checked;
+            isLocalOverrideActive = isManualSelected;
+            localStorage.setItem('bijouterie_local_override_active', isManualSelected ? 'true' : 'false');
+
+            // Save Sheet URL
+            const urlInput = document.getElementById('sheet-url-input').value.trim();
+            activeSheetUrl = urlInput || SHEET_CSV_URL;
+            localStorage.setItem('bijouterie_sheet_url', activeSheetUrl);
+
+            if (isManualSelected) {
+                // Save manual prices
+                const categories = ['venteLocal', 'venteImport', 'achatLocal', 'achatImport'];
+                categories.forEach(cat => {
+                    const min = parseInt(document.getElementById(`input-${cat}-min`).value, 10) || 0;
+                    const max = parseInt(document.getElementById(`input-${cat}-max`).value, 10) || 0;
+                    currentPrices[cat] = { min, max };
+                });
+                
+                // Save occasion single price
+                const occasionPrice = parseInt(document.getElementById('input-occasion-price').value, 10) || 0;
+                currentPrices.occasion = { min: occasionPrice, max: occasionPrice };
+
+                localStorage.setItem('bijouterie_manual_prices', JSON.stringify(currentPrices));
+                
+                // Redraw immediately
+                const dot = document.getElementById('update-status-dot');
+                dot.className = "status-dot"; // stable green
+                document.getElementById('error-banner').style.display = 'none';
+                updateDateUI();
+                renderPrices();
+            } else {
+                // Sheets active, fetch again
+                fetchPrices();
+            }
+
+            closeDialog('admin-dialog');
+        }
+
+        function loadManualPrices() {
+            const storedPrices = localStorage.getItem('bijouterie_manual_prices');
+            
+            if (storedPrices) {
+                currentPrices = JSON.parse(storedPrices);
+            }
+            
+            const dot = document.getElementById('update-status-dot');
+            dot.className = "status-dot";
+            updateDateUI();
+            renderPrices();
+        }
+
+        function loadConfiguration() {
+            // Load preferences from local storage on bootstrap
+            const storedUrl = localStorage.getItem('bijouterie_sheet_url');
+            if (storedUrl) {
+                activeSheetUrl = storedUrl;
+            }
+
+            const overrideState = localStorage.getItem('bijouterie_local_override_active');
+            if (overrideState === 'true') {
+                isLocalOverrideActive = true;
+            }
+        }
+
+        // =========================================================================
+        // 7. INITIALIZATION
+        // =========================================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            // Load stored configurations (source URL and mode override)
+            loadConfiguration();
+            
+            // Set initial language to Arabic (translates title/body)
+            changeLanguage('ar');
+            
+            // Fetch live prices or draw manual override
+            fetchPrices();
+        });
     </script>
 </body>
 </html>
